@@ -1,2 +1,2 @@
 # MathCore
-Biblioteca de matemática básica e financeira em C99
+Uma biblioteca focada em Matemática Elementar e Sequências, Teoria dos Números e Combinatória, Álgebra e Frações, Estatística, Teoria dos conjuntos, Matrizes, Matemática Financeira e Estruturas de Dados Avançada.
