@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "MathCore", "index.html", [
-    [ "MathCore — Biblioteca de Matemática Elementar &amp; Álgebra Linear Exata em C", "index.html", "index" ],
+    [ "MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C", "index.html", "index" ],
     [ "Topics", "topics.html", "topics" ],
     [ "Data Structures", "annotated.html", [
       [ "Data Structures", "annotated.html", "annotated_dup" ],

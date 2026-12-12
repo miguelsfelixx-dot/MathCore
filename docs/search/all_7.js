@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['c_0',['MathCore — Biblioteca de Matemática Elementar &amp;amp; Álgebra Linear Exata em C',['../index.html',1,'']]],
+  ['c_0',['MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C',['../index.html',1,'']]],
   ['c_1',['c',['../structmatrix.html#a9499b963be4febd5b909822a4d0ae290',1,'matrix::c'],['../structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949',1,'matrix_fraction::c']]],
   ['combinacao_5frepeticao_2',['combinacao_repeticao',['../group__teoria__numeros.html#gab1f8101a046f16f85544553cff371e3c',1,'mathcoredoxy.h']]],
   ['combinacao_5fsimples_3',['combinacao_simples',['../group__teoria__numeros.html#ga3ed7aff665120c4b1925adb2a8be19d3',1,'mathcoredoxy.h']]],

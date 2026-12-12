@@ -1,5 +1,5 @@
 /**
- * @mainpage MathCore — Biblioteca de Matemática Elementar & Álgebra Linear Exata em C
+ * @mainpage MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C
  *
  * @section intro Visão Geral
  * A **MathCore** é uma biblioteca modular desenvolvida em linguagem C que reúne funções de
@@ -11,9 +11,9 @@
  * pontos flutuantes, aumentando a precisão dos cálculos.
  *
  * @section destaques Destaques Técnicos
- * - Precisão Racional: Toda operação matricial fracionária opera sobre numerador e denominador inteiros,
+ * - Precisão: Toda operação matricial fracionária opera sobre numerador e denominador inteiros,
  *   chamando simp_fraction() após cada passo elemental para evitar estouro de inteiros e manter
- *   todas as frações na forma irredutível.
+ *   todas as frações na forma mais simplificada possível.
  * - Matrizes são alocadas como um único vetor linear (`l * c`)
  *   pela fórmula m->v[i * m->c + j] e liberação completa com apenas duas chamadas a free().
  * - A lista encadeada (struct lista_matrix) armazena ponteiros para matrizes
@@ -22,8 +22,8 @@
  * @section modulos Módulos da Biblioteca
  * | Módulo | Principais Estruturas e Funções | Finalidade |
  * | :--- | :--- | :--- |
- * | **1. Álgebra e Frações** | struct fraction, soma_frac(), sub_frac(), mult_frac(), div_frac(), simp_fraction() | Aritmética racional exata com simplificação automática por MDC/MMC. |
- * | **2. Matrizes & Escalonamento** | struct matrix, struct matrix_fraction, struct lista_matrix, matrix_frac_escalonar(), lista_matrix_escalonar() | Operações matriciais reais/racionais e escalonamento Gauss-Jordan em lote. |
+ * | **1. Álgebra e Frações** | struct fraction, soma_frac(), sub_frac(), mult_frac(), div_frac(), simp_fraction() | Aritmética racional com simplificação automática por MDC/MMC. |
+ * | **2. Matrizes & Escalonamento** | struct matrix, struct matrix_fraction, struct lista_matrix, matrix_frac_escalonar(), lista_matrix_escalonar() | Operações matriciais reais/racionais e escalonamento. |
  * | **3. Teoria dos Números** | mdc(), mmc(), fatorial(), primo(), arranjo_simples(), combinacao_simples(), fibonacci(), pa_soma(), pg_soma() | Divisibilidade, contagem combinatória, sequências e progressões. |
  * | **4. Estruturas de Dados** | struct lista, struct element, list_insert_final(), remove_by_value(), free_list() | Lista simplesmente encadeada dinâmica para inteiros. |
  * | **5. Estatística** | media(), mediana(), media_ponderada(), moda() | Medidas de tendência central para conjuntos de dados reais. |
@@ -33,7 +33,7 @@
  * escalonamento simultâneo pelo método de Gauss-Jordan:
  *
  * ```c
- * #include <stdio.h>
+ *
  * #include "mathcore.h"
  *
  * int main(void) {
@@ -96,7 +96,7 @@
  *
  *
  * @section compilacao Compilação no Linux
- * - **Binário executável:** `gcc -Wall -Wextra main.c mathcore.c -o programa -lm && ./programa`
+ * - **Executável:** `gcc -Wall -Wextra main.c mathcore.c -o programa -lm && ./programa`
  * - **Documentação HTML:** `doxygen Doxyfile`
  */
 
@@ -179,7 +179,7 @@ struct fraction div_frac(struct fraction a, struct fraction b);
 
 /**
  * @struct matrix
- * @brief Representa uma matriz bidimensional de números em ponto flutuante.
+ * @brief Representa uma matriz de números do tipo ponto float.
  * @details Os elementos são mapeados no vetor @c v através da fórmula @c v[i * c + j].
  */
 struct matrix {
@@ -553,13 +553,13 @@ void add_via_terminal(struct lista *l, int argc, char *argv[]);
 
 /**
  * @brief Remove e desaloca o último elemento da lista encadeada.
- * @param l Ponteiro para o descritor da lista.
+ * @param l Ponteiro para a lista.
  */
 void remove_final(struct lista *l);
 
 /**
  * @brief Busca e remove a primeira ocorrência de um valor inteiro na lista.
- * @param l Ponteiro para o descritor da lista.
+ * @param l Ponteiro para a lista.
  * @param value Valor inteiro a ser removido.
  */
 void remove_by_value(struct lista *l, int value);
@@ -573,7 +573,7 @@ void remove_by_position(struct lista *l, int index);
 
 /**
  * @brief Libera todos os nós da lista encadeada e reinicia seus campos.
- * @param l Ponteiro para o descritor da lista.
+ * @param l Ponteiro para a lista.
  */
 void free_list(struct lista *l);
 
@@ -581,7 +581,7 @@ void free_list(struct lista *l);
 
 /**
  * @defgroup estatistica 5. Estatística Descritiva
- * @brief Medidas de tendência central para conjuntos de dados reais.
+ * @brief Medidas de tendência central para conjuntos de dados.
  * @{
  */
 

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>MathCore: MathCore — Biblioteca de Matemática Elementar &amp; Álgebra Linear Exata em C</title>
+<title>MathCore: MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">MathCore — Biblioteca de Matemática Elementar &amp; Álgebra Linear Exata em C </div></div>
+  <div class="headertitle"><div class="title">MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><h1 class="doxsection"><a class="anchor" id="intro"></a>
@@ -118,7 +118,7 @@ Visão Geral</h1>
 <h1 class="doxsection"><a class="anchor" id="destaques"></a>
 Destaques Técnicos</h1>
 <ul>
-<li>Precisão Racional: Toda operação matricial fracionária opera sobre numerador e denominador inteiros, chamando <a class="el" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c" title="Reduz uma fração aos seus menores termos e normaliza o sinal.">simp_fraction()</a> após cada passo elemental para evitar estouro de inteiros e manter todas as frações na forma irredutível.</li>
+<li>Precisão: Toda operação matricial fracionária opera sobre numerador e denominador inteiros, chamando <a class="el" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c" title="Reduz uma fração aos seus menores termos e normaliza o sinal.">simp_fraction()</a> após cada passo elemental para evitar estouro de inteiros e manter todas as frações na forma mais simplificada possível.</li>
 <li>Matrizes são alocadas como um único vetor linear (<span class="tt">l * c</span>) pela fórmula m-&gt;v[i * m-&gt;c + j] e liberação completa com apenas duas chamadas a free().</li>
 <li>A lista encadeada (struct <a class="el" href="structlista__matrix.html" title="Estrutura de uma lista simplesmente encadeada de matrizes de frações.">lista_matrix</a>) armazena ponteiros para matrizes de n dimensões e aplica a eliminação de Gauss-Jordan diretamente na memória.</li>
 </ul>
@@ -128,9 +128,9 @@ Módulos da Biblioteca</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadLeft">Módulo  </th><th class="markdownTableHeadLeft">Principais Estruturas e Funções  </th><th class="markdownTableHeadLeft">Finalidade  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyLeft"><b>1. Álgebra e Frações</b>  </td><td class="markdownTableBodyLeft">struct fraction, <a class="el" href="group__fracoes.html#gaf16afc345ecaa14ad6553d118ee31217" title="Calcula a soma exata de duas frações.">soma_frac()</a>, <a class="el" href="group__fracoes.html#gae3a36eaed5ad41e08049a2ec71ffe408" title="Calcula a subtração exata entre duas frações.">sub_frac()</a>, <a class="el" href="group__fracoes.html#ga8ece920c64a461ed8dbb2cf2e2b42c03" title="Calcula o produto exato entre duas frações.">mult_frac()</a>, <a class="el" href="group__fracoes.html#ga20920f4bf86c285b3cbecb455e8c7881" title="Calcula a divisão exata entre duas frações.">div_frac()</a>, <a class="el" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c" title="Reduz uma fração aos seus menores termos e normaliza o sinal.">simp_fraction()</a>  </td><td class="markdownTableBodyLeft">Aritmética racional exata com simplificação automática por MDC/MMC.  </td></tr>
+<td class="markdownTableBodyLeft"><b>1. Álgebra e Frações</b>  </td><td class="markdownTableBodyLeft">struct fraction, <a class="el" href="group__fracoes.html#gaf16afc345ecaa14ad6553d118ee31217" title="Calcula a soma exata de duas frações.">soma_frac()</a>, <a class="el" href="group__fracoes.html#gae3a36eaed5ad41e08049a2ec71ffe408" title="Calcula a subtração exata entre duas frações.">sub_frac()</a>, <a class="el" href="group__fracoes.html#ga8ece920c64a461ed8dbb2cf2e2b42c03" title="Calcula o produto exato entre duas frações.">mult_frac()</a>, <a class="el" href="group__fracoes.html#ga20920f4bf86c285b3cbecb455e8c7881" title="Calcula a divisão exata entre duas frações.">div_frac()</a>, <a class="el" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c" title="Reduz uma fração aos seus menores termos e normaliza o sinal.">simp_fraction()</a>  </td><td class="markdownTableBodyLeft">Aritmética racional com simplificação automática por MDC/MMC.  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyLeft"><b>2. Matrizes &amp; Escalonamento</b>  </td><td class="markdownTableBodyLeft">struct matrix, struct <a class="el" href="structmatrix__fraction.html" title="Representa uma matriz com cada elemento armazenando frações exatas.">matrix_fraction</a>, struct <a class="el" href="structlista__matrix.html" title="Estrutura de uma lista simplesmente encadeada de matrizes de frações.">lista_matrix</a>, <a class="el" href="group__matrizes.html#ga2b2a8f72bc5d10b193c40ab66e34e212" title="Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-Jordan).">matrix_frac_escalonar()</a>, <a class="el" href="group__matrizes.html#gaa05c01c4bad04bcc1d8db36959765953" title="Aplica o escalonamento de Gauss-Jordan em todas as matrizes da lista encadeada.">lista_matrix_escalonar()</a>  </td><td class="markdownTableBodyLeft">Operações matriciais reais/racionais e escalonamento Gauss-Jordan em lote.  </td></tr>
+<td class="markdownTableBodyLeft"><b>2. Matrizes &amp; Escalonamento</b>  </td><td class="markdownTableBodyLeft">struct matrix, struct <a class="el" href="structmatrix__fraction.html" title="Representa uma matriz com cada elemento armazenando frações exatas.">matrix_fraction</a>, struct <a class="el" href="structlista__matrix.html" title="Estrutura de uma lista simplesmente encadeada de matrizes de frações.">lista_matrix</a>, <a class="el" href="group__matrizes.html#ga2b2a8f72bc5d10b193c40ab66e34e212" title="Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-Jordan).">matrix_frac_escalonar()</a>, <a class="el" href="group__matrizes.html#gaa05c01c4bad04bcc1d8db36959765953" title="Aplica o escalonamento de Gauss-Jordan em todas as matrizes da lista encadeada.">lista_matrix_escalonar()</a>  </td><td class="markdownTableBodyLeft">Operações matriciais reais/racionais e escalonamento.  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyLeft"><b>3. Teoria dos Números</b>  </td><td class="markdownTableBodyLeft"><a class="el" href="group__teoria__numeros.html#ga0a30302f4720a1282e1b5fd5dbed015a" title="Calcula o Máximo Divisor Comum (MDC) entre dois inteiros pelo Algoritmo de Euclides.">mdc()</a>, <a class="el" href="group__teoria__numeros.html#gaa3d7c552c82bafc4972a6cb1605b028e" title="Calcula o Mínimo Múltiplo Comum (MMC) entre dois inteiros.">mmc()</a>, <a class="el" href="group__teoria__numeros.html#ga509c2abefce0fa13a97ffc22aa877d44" title="Calcula o fatorial de um número natural (n!).">fatorial()</a>, <a class="el" href="group__teoria__numeros.html#ga30d47071b258cfef99f4bd7ab1caad2a" title="Verifica se um número inteiro é primo.">primo()</a>, <a class="el" href="group__teoria__numeros.html#ga09974c2219d3e70c628eb4a326b9619d" title="Calcula o número de arranjos simples A(n, p).">arranjo_simples()</a>, <a class="el" href="group__teoria__numeros.html#ga3ed7aff665120c4b1925adb2a8be19d3" title="Calcula o número de combinações simples C(n, p).">combinacao_simples()</a>, <a class="el" href="group__teoria__numeros.html#ga0f2482d5243c1be4d9bbe9f94c9b1d4c" title="Calcula o n-ésimo termo da sequência de Fibonacci.">fibonacci()</a>, <a class="el" href="group__teoria__numeros.html#ga7b5465b9015e9452aeb913512a101c72" title="Calcula a soma dos n primeiros termos de uma Progressão Aritmética (PA).">pa_soma()</a>, <a class="el" href="group__teoria__numeros.html#ga40542c275c1ce8c93488429bb209be22" title="Calcula a soma dos n primeiros termos de uma Progressão Geométrica (PG).">pg_soma()</a>  </td><td class="markdownTableBodyLeft">Divisibilidade, contagem combinatória, sequências e progressões.  </td></tr>
 <tr class="markdownTableRowEven">
@@ -141,8 +141,7 @@ Módulos da Biblioteca</h1>
 <h1 class="doxsection"><a class="anchor" id="exemplo"></a>
 Exemplo de Aplicação</h1>
 <p>O exemplo abaixo demonstra a criação de uma lista encadeada de matrizes compostas por frações e seu escalonamento simultâneo pelo método de Gauss-Jordan:</p>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;stdio.h&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;mathcore.h&quot;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;mathcore.h&quot;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main(<span class="keywordtype">void</span>) {</div>
 <div class="line">    <span class="keyword">struct </span><a class="code hl_struct" href="structlista__matrix.html">lista_matrix</a> l;</div>
@@ -208,7 +207,7 @@ Exemplo de Aplicação</h1>
  * </pre><h1 class="doxsection"><a class="anchor" id="compilacao"></a>
 Compilação no Linux</h1>
 <ul>
-<li><b>Binário executável:</b> <span class="tt">gcc -Wall -Wextra main.c mathcore.c -o programa -lm &amp;&amp; ./programa</span></li>
+<li><b>Executável:</b> <span class="tt">gcc -Wall -Wextra main.c mathcore.c -o programa -lm &amp;&amp; ./programa</span></li>
 <li><b>Documentação HTML:</b> <span class="tt">doxygen Doxyfile</span> </li>
 </ul>
 </div></div><!-- PageDoc -->

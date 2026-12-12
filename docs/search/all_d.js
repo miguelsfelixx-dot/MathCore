@@ -1,7 +1,7 @@
 var searchData=
 [
   ['l_0',['l',['../structmatrix.html#a5be40caa3b21e52f4c60b0846f1bd6b1',1,'matrix::l'],['../structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e',1,'matrix_fraction::l']]],
-  ['linear_20exata_20em_20c_1',['MathCore — Biblioteca de Matemática Elementar &amp;amp; Álgebra Linear Exata em C',['../index.html',1,'']]],
+  ['linear_20matrizes_20exata_20em_20c_1',['MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C',['../index.html',1,'']]],
   ['linux_2',['Compilação no Linux',['../index.html#compilacao',1,'']]],
   ['list_5finsert_5fcomeco_3',['list_insert_comeco',['../group__estrutura__dados.html#ga4d115438092a762ce00a41f628df1917',1,'mathcoredoxy.h']]],
   ['list_5finsert_5ffinal_4',['list_insert_final',['../group__estrutura__dados.html#ga186da718a068e05b26a093aa2276ddb9',1,'mathcoredoxy.h']]],
