@@ -1,4 +1,3 @@
-#include <stdio.h>
 #include "mathcore.h"
 
 int main(void) {
