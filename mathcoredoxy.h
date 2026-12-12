@@ -2,12 +2,12 @@
  * @mainpage MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) Exata em C
  *
  * @section intro Visão Geral
- * A **MathCore** é uma biblioteca modular desenvolvida em linguagem C que reúne funções de
+ * A **MathCore** é uma biblioteca desenvolvida em linguagem C que reúne funções de
  * **Teoria dos Números**, **Combinatória**, **Aritmética Racional Exata**, **Estruturas de Dados Dinâmicas**,
- * Estatística Descritiva e Álgebra Linear(matrizes), culminando em um motor de escalonamento de Gauss-Jordan
+ * Estatística Descritiva e Álgebra Linear(matrizes), com aplicação de exemplo baseada no escalonamento
  * para listas simplesmente encadeadas de matrizes compostas por frações.
  *
- * O projeto foi estruturado para eliminar erros de arredondamento quando usado divisões com
+ * O projeto foi criado visando eliminar erros de arredondamento quando usado divisões com
  * pontos flutuantes, aumentando a precisão dos cálculos.
  *
  * @section destaques Destaques Técnicos
