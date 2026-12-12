@@ -1,0 +1,169 @@
+\doxysection{mathcoredoxy.\+h}
+\hypertarget{mathcoredoxy_8h_source}{}\label{mathcoredoxy_8h_source}\doxymbox{\hyperlink{mathcoredoxy_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \textcolor{preprocessor}{\#ifndef\ MATHCORE\_H}}
+\DoxyCodeLine{00110\ \textcolor{preprocessor}{\#define\ MATHCORE\_H}}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \textcolor{preprocessor}{\#include\ <math.h>}}
+\DoxyCodeLine{00113\ \textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{00114\ \textcolor{preprocessor}{\#include\ <stdlib.h>}}
+\DoxyCodeLine{00115\ }
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00126\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \{}
+\DoxyCodeLine{00127\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structfraction_a7700ec3a4dbbd05ba26e243fe5583a85}{num}};\ }
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structfraction_a3569bfeb6d1f16b37fb6f3a3f18cadcb}{den}};\ }
+\DoxyCodeLine{00129\ \};}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00137\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \doxymbox{\hyperlink{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217}{soma\_frac}}(struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ a,\ struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ b);}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00146\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \doxymbox{\hyperlink{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}{simp\_fraction}}(struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ f);}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00154\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \doxymbox{\hyperlink{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408}{sub\_frac}}(struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ a,\ struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ b);}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00162\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \doxymbox{\hyperlink{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03}{mult\_frac}}(struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ a,\ struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ b);}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00170\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ \doxymbox{\hyperlink{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881}{div\_frac}}(struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ a,\ struct\ \doxymbox{\hyperlink{structfraction}{fraction}}\ b);}
+\DoxyCodeLine{00171\ }
+\DoxyCodeLine{00173\ }
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00185\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ \{}
+\DoxyCodeLine{00186\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix_a5be40caa3b21e52f4c60b0846f1bd6b1}{l}};\ }
+\DoxyCodeLine{00187\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix_a9499b963be4febd5b909822a4d0ae290}{c}};\ }
+\DoxyCodeLine{00188\ \ \ \ \ \textcolor{keywordtype}{float}\ *\doxymbox{\hyperlink{structmatrix_a5f52df12b58956835aef6be488b93086}{v}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00189\ \};}
+\DoxyCodeLine{00190\ }
+\DoxyCodeLine{00196\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ \{}
+\DoxyCodeLine{00197\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}};\ \ \ \ \ }
+\DoxyCodeLine{00198\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix__fraction_a23508076dd111ea0bf9f3990f8ee7949}{c}};\ \ \ \ \ }
+\DoxyCodeLine{00199\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structfraction}{fraction}}\ *\doxymbox{\hyperlink{structmatrix__fraction_ae95b5d3de2614e9c61f82833c9b1734a}{v}};\ }
+\DoxyCodeLine{00200\ \};}
+\DoxyCodeLine{00201\ }
+\DoxyCodeLine{00206\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement__matrix}{element\_matrix}}\ \{}
+\DoxyCodeLine{00207\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *\doxymbox{\hyperlink{structelement__matrix_afe708ff9b1d9aacc8e126b5b905c2de2}{matriz}};\ }
+\DoxyCodeLine{00208\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement__matrix}{element\_matrix}}\ *\doxymbox{\hyperlink{structelement__matrix_a0f0e93e94e52ca68ceed95067cfa582b}{next}};\ \ \ \ }
+\DoxyCodeLine{00209\ \};}
+\DoxyCodeLine{00210\ }
+\DoxyCodeLine{00215\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ \{}
+\DoxyCodeLine{00216\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement__matrix}{element\_matrix}}\ *\doxymbox{\hyperlink{structlista__matrix_a7dc45ca483d36604abb61c0b5d3ef072}{first}};\ }
+\DoxyCodeLine{00217\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structlista__matrix_a38928810838868e6b79c39a169eccfee}{n}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00218\ \};}
+\DoxyCodeLine{00219\ }
+\DoxyCodeLine{00226\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_gaea28bf703bd6b83801568928f66e3a7b}{matrix\_new}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix_a5be40caa3b21e52f4c60b0846f1bd6b1}{l}},\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix_a9499b963be4febd5b909822a4d0ae290}{c}});}
+\DoxyCodeLine{00227\ }
+\DoxyCodeLine{00232\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga0ef73845e4a03990dd151868f2f77484}{mat\_free}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00233\ }
+\DoxyCodeLine{00241\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga91a302819eecde05401197086073fa47}{matrix\_set}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m,\ \textcolor{keywordtype}{int}\ i,\ \textcolor{keywordtype}{int}\ j,\ \textcolor{keywordtype}{float}\ valor);}
+\DoxyCodeLine{00242\ }
+\DoxyCodeLine{00250\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__matrizes_gaf7f91f832268e40ccde1cc51e310453b}{matrix\_lecture}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m,\ \textcolor{keywordtype}{int}\ i,\ \textcolor{keywordtype}{int}\ j);}
+\DoxyCodeLine{00251\ }
+\DoxyCodeLine{00256\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga4854e5347bbc01d21236dce7eb6d9156}{matrix\_print}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00257\ }
+\DoxyCodeLine{00264\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_ga3fadfbc861c5f6a698e180efa8b64bd1}{matrix\_soma}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *a,\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *b);}
+\DoxyCodeLine{00265\ }
+\DoxyCodeLine{00272\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_ga7ce0f8fdceef027b130ae957336cd9b1}{matrix\_sub}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *a,\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *b);}
+\DoxyCodeLine{00273\ }
+\DoxyCodeLine{00280\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_ga411785bab4449445cecb68e6f82f9174}{matrix\_escalar}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m,\ \textcolor{keywordtype}{float}\ escalar);}
+\DoxyCodeLine{00281\ }
+\DoxyCodeLine{00288\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_ga3f4613b7fae337a3042832816c30f49f}{matrix\_mult}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *a,\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *b);}
+\DoxyCodeLine{00289\ }
+\DoxyCodeLine{00295\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_ga02234274913233257f5dcf47ff195c71}{matrix\_transposta}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00296\ }
+\DoxyCodeLine{00302\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix}{matrix}}\ *\doxymbox{\hyperlink{group__matrizes_gaf75256c4d64ac8f53dc22ddd3fa0819a}{matriz\_identity}}(\textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00303\ }
+\DoxyCodeLine{00308\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga2d70097efa17270ab4a116ee673682b6}{matrix\_set\_identity}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00309\ }
+\DoxyCodeLine{00315\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__matrizes_ga184fa1cd1d402c92f2ac7962769bbb7d}{matrix\_traco}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00316\ }
+\DoxyCodeLine{00322\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__matrizes_ga4d9d411e3af742feef881d1e49fc8366}{matrix\_determ}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix}{matrix}}\ *m);}
+\DoxyCodeLine{00323\ }
+\DoxyCodeLine{00330\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *\doxymbox{\hyperlink{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}{mat\_frac\_new}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}},\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structmatrix__fraction_a23508076dd111ea0bf9f3990f8ee7949}{c}});}
+\DoxyCodeLine{00331\ }
+\DoxyCodeLine{00340\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ i,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ j,\ \textcolor{keywordtype}{int}\ num,\ \textcolor{keywordtype}{int}\ den);}
+\DoxyCodeLine{00341\ }
+\DoxyCodeLine{00347\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga106a13c0ba79f7285d77252957a145d7}{matrix\_print\_frac}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m);}
+\DoxyCodeLine{00348\ }
+\DoxyCodeLine{00355\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212}{matrix\_frac\_escalonar}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m);}
+\DoxyCodeLine{00356\ }
+\DoxyCodeLine{00361\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_gac7145dde0d553cdc86e8dcec98e2cdd5}{matrix\_frac\_free}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m);}
+\DoxyCodeLine{00362\ }
+\DoxyCodeLine{00368\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}{lista\_matrix\_add}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ *\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}},\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m);}
+\DoxyCodeLine{00369\ }
+\DoxyCodeLine{00374\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}{lista\_matrix\_escalonar}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ *\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{00375\ }
+\DoxyCodeLine{00380\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3}{lista\_matrix\_print}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ *\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{00381\ }
+\DoxyCodeLine{00387\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745}{lista\_matrix\_free}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ *\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{00388\ }
+\DoxyCodeLine{00390\ }
+\DoxyCodeLine{00396\ }
+\DoxyCodeLine{00403\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a}{mdc}}(\textcolor{keywordtype}{int}\ a,\ \textcolor{keywordtype}{int}\ b);}
+\DoxyCodeLine{00404\ }
+\DoxyCodeLine{00411\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e}{mmc}}(\textcolor{keywordtype}{int}\ a,\ \textcolor{keywordtype}{int}\ b);}
+\DoxyCodeLine{00412\ }
+\DoxyCodeLine{00418\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44}{fatorial}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00419\ }
+\DoxyCodeLine{00425\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a}{primo}}(\textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00426\ }
+\DoxyCodeLine{00433\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d}{arranjo\_simples}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ p);}
+\DoxyCodeLine{00434\ }
+\DoxyCodeLine{00441\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3}{combinacao\_simples}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ p);}
+\DoxyCodeLine{00442\ }
+\DoxyCodeLine{00449\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_gab1f8101a046f16f85544553cff371e3c}{combinacao\_repeticao}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ p);}
+\DoxyCodeLine{00450\ }
+\DoxyCodeLine{00457\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_ga4027b1cb6d562d8e79859e4730c2f0bf}{arranjo\_repeticao}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ p);}
+\DoxyCodeLine{00458\ }
+\DoxyCodeLine{00464\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \doxymbox{\hyperlink{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c}{fibonacci}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00465\ }
+\DoxyCodeLine{00473\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__teoria__numeros_gae8b4acd2e5d2da1c288adb52052ac0bd}{pa\_termo}}(\textcolor{keywordtype}{float}\ a1,\ \textcolor{keywordtype}{float}\ r,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00474\ }
+\DoxyCodeLine{00482\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72}{pa\_soma}}(\textcolor{keywordtype}{float}\ a1,\ \textcolor{keywordtype}{float}\ r,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00483\ }
+\DoxyCodeLine{00491\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22}{pg\_soma}}(\textcolor{keywordtype}{float}\ a1,\ \textcolor{keywordtype}{float}\ q,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00492\ }
+\DoxyCodeLine{00494\ }
+\DoxyCodeLine{00500\ }
+\DoxyCodeLine{00505\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement}{element}}\ \{}
+\DoxyCodeLine{00506\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structelement_afbf462b4f04e5a70b04e2170d5fb16b7}{value}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00507\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement}{element}}\ *\doxymbox{\hyperlink{structelement_aaafe0042496c2573c14b8f5c6be41edb}{next}};\ }
+\DoxyCodeLine{00508\ \};}
+\DoxyCodeLine{00509\ }
+\DoxyCodeLine{00514\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structlista}{lista}}\ \{}
+\DoxyCodeLine{00515\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement}{element}}\ *\doxymbox{\hyperlink{structlista_a2c03cf2ab402b9003bfafb4d73378468}{first}};\ }
+\DoxyCodeLine{00516\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structlista_a9a4115ded912d57099f6ecca7714bcc6}{n}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00517\ \};}
+\DoxyCodeLine{00518\ }
+\DoxyCodeLine{00523\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga0843bbaf041ccd4b1100beb8628e3505}{list\_print}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l);}
+\DoxyCodeLine{00524\ }
+\DoxyCodeLine{00530\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structelement}{element}}\ *\doxymbox{\hyperlink{group__estrutura__dados_gab2b640b67d219096f8a99bb52654e257}{new\_element}}(\textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structelement_afbf462b4f04e5a70b04e2170d5fb16b7}{value}});}
+\DoxyCodeLine{00531\ }
+\DoxyCodeLine{00537\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9}{list\_insert\_final}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l,\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structelement}{element}}\ *elemento);}
+\DoxyCodeLine{00538\ }
+\DoxyCodeLine{00544\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga4d115438092a762ce00a41f628df1917}{list\_insert\_comeco}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l,\ \textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structelement}{element}}\ *elemento);}
+\DoxyCodeLine{00545\ }
+\DoxyCodeLine{00552\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga874d08a425e607ecb57b2df2447247df}{add\_via\_terminal}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l,\ \textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}\ *argv[]);}
+\DoxyCodeLine{00553\ }
+\DoxyCodeLine{00558\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga917b2986aa5a838acf460a98281a20a5}{remove\_final}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l);}
+\DoxyCodeLine{00559\ }
+\DoxyCodeLine{00565\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c}{remove\_by\_value}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l,\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structelement_afbf462b4f04e5a70b04e2170d5fb16b7}{value}});}
+\DoxyCodeLine{00566\ }
+\DoxyCodeLine{00572\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_gab92af86da2bd0fdff934fb50e90521c1}{remove\_by\_position}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l,\ \textcolor{keywordtype}{int}\ index);}
+\DoxyCodeLine{00573\ }
+\DoxyCodeLine{00578\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a}{free\_list}}(\textcolor{keyword}{struct}\ \doxymbox{\hyperlink{structlista}{lista}}\ *l);}
+\DoxyCodeLine{00579\ }
+\DoxyCodeLine{00581\ }
+\DoxyCodeLine{00587\ }
+\DoxyCodeLine{00594\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30}{media}}(\textcolor{keywordtype}{float}\ *v,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00595\ }
+\DoxyCodeLine{00602\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__estatistica_gabc05fcb3bc3390233dba68be00e80079}{mediana}}(\textcolor{keywordtype}{float}\ *v,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00603\ }
+\DoxyCodeLine{00611\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a}{media\_ponderada}}(\textcolor{keywordtype}{float}\ *v,\ \textcolor{keywordtype}{float}\ *pesos,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00612\ }
+\DoxyCodeLine{00619\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c}{moda}}(\textcolor{keywordtype}{float}\ *v,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00620\ }
+\DoxyCodeLine{00622\ }
+\DoxyCodeLine{00623\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ MATHCORE\_H\ */}\textcolor{preprocessor}{}}
+
+\end{DoxyCode}

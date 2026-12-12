@@ -1,0 +1,113 @@
+\doxysection{
+\begin{DoxyEnumerate}
+\item Estatística Descritiva 
+\end{DoxyEnumerate}}
+\hypertarget{group__estatistica}{}\label{group__estatistica}\index{Estatística Descritiva@{Estatística Descritiva}}
+
+
+Medidas de tendência central para conjuntos de dados reais.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+float \doxymbox{\hyperlink{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30}{media}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a média aritmética simples de um vetor de floats. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_gabc05fcb3bc3390233dba68be00e80079}{mediana}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a mediana de um vetor de floats sem alterar o vetor original. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a}{media\+\_\+ponderada}} (float \texorpdfstring{$\ast$}{*}v, float \texorpdfstring{$\ast$}{*}pesos, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a média aritmética ponderada de um vetor de valores e seus respectivos pesos. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c}{moda}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Determina a moda (valor de maior frequência absoluta) de um vetor de floats. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Medidas de tendência central para conjuntos de dados reais. 
+
+
+
+\label{group__estatistica_doc-func-members}
+\Hypertarget{group__estatistica_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30}\index{5. Estatística Descritiva@{5. Estatística Descritiva}!media@{media}}
+\index{media@{media}!5. Estatística Descritiva@{5. Estatística Descritiva}}
+\doxysubsubsection{\texorpdfstring{media()}{media()}}
+{\footnotesize\ttfamily \label{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30} 
+float media (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{v}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a média aritmética simples de um vetor de floats. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & Ponteiro para o vetor de valores. \\
+\hline
+{\em n} & Quantidade de elementos no vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Média aritmética, ou 0.\+0 se {\ttfamily v} for NULL ou {\ttfamily n} == 0. 
+\end{DoxyReturn}
+\Hypertarget{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a}\index{5. Estatística Descritiva@{5. Estatística Descritiva}!media\_ponderada@{media\_ponderada}}
+\index{media\_ponderada@{media\_ponderada}!5. Estatística Descritiva@{5. Estatística Descritiva}}
+\doxysubsubsection{\texorpdfstring{media\_ponderada()}{media\_ponderada()}}
+{\footnotesize\ttfamily \label{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a} 
+float media\+\_\+ponderada (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{v}{, }\item[{float \texorpdfstring{$\ast$}{*}}]{pesos}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a média aritmética ponderada de um vetor de valores e seus respectivos pesos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & Ponteiro para o vetor de valores. \\
+\hline
+{\em pesos} & Ponteiro para o vetor de pesos correspondentes. \\
+\hline
+{\em n} & Quantidade de elementos. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Média ponderada calculada. 
+\end{DoxyReturn}
+\Hypertarget{group__estatistica_gabc05fcb3bc3390233dba68be00e80079}\index{5. Estatística Descritiva@{5. Estatística Descritiva}!mediana@{mediana}}
+\index{mediana@{mediana}!5. Estatística Descritiva@{5. Estatística Descritiva}}
+\doxysubsubsection{\texorpdfstring{mediana()}{mediana()}}
+{\footnotesize\ttfamily \label{group__estatistica_gabc05fcb3bc3390233dba68be00e80079} 
+float mediana (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{v}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a mediana de um vetor de floats sem alterar o vetor original. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & Ponteiro para o vetor de valores. \\
+\hline
+{\em n} & Quantidade de elementos no vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor mediano do conjunto, ou 0.\+0 se {\ttfamily v} for NULL ou {\ttfamily n} == 0. 
+\end{DoxyReturn}
+\Hypertarget{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c}\index{5. Estatística Descritiva@{5. Estatística Descritiva}!moda@{moda}}
+\index{moda@{moda}!5. Estatística Descritiva@{5. Estatística Descritiva}}
+\doxysubsubsection{\texorpdfstring{moda()}{moda()}}
+{\footnotesize\ttfamily \label{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c} 
+float moda (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{v}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Determina a moda (valor de maior frequência absoluta) de um vetor de floats. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & Ponteiro para o vetor de valores. \\
+\hline
+{\em n} & Quantidade de elementos no vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Elemento mais frequente em {\ttfamily v}, ou 0.\+0 se {\ttfamily v} for NULL. 
+\end{DoxyReturn}

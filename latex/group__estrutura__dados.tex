@@ -1,0 +1,198 @@
+\doxysection{
+\begin{DoxyEnumerate}
+\item Estruturas de Dados (Lista Encadeada de Inteiros) 
+\end{DoxyEnumerate}}
+\hypertarget{group__estrutura__dados}{}\label{group__estrutura__dados}\index{Estruturas de Dados (Lista Encadeada de Inteiros)@{Estruturas de Dados (Lista Encadeada de Inteiros)}}
+
+
+Implementação de lista simplesmente encadeada dinâmica para inteiros.  
+
+
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structelement}{element}}
+\begin{DoxyCompactList}\small\item\em Nó de uma lista simplesmente encadeada contendo um valor inteiro. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structlista}{lista}}
+\begin{DoxyCompactList}\small\item\em Descritor de uma lista simplesmente encadeada de inteiros. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga0843bbaf041ccd4b1100beb8628e3505}{list\+\_\+print}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime todos os elementos da lista encadeada no formato "{}v1 -\/$>$ v2 -\/$>$ NULL"{}. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__estrutura__dados_gab2b640b67d219096f8a99bb52654e257}{new\+\_\+element}} (int value)
+\begin{DoxyCompactList}\small\item\em Aloca na memória um novo nó inicializado com o inteiro informado. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9}{list\+\_\+insert\+\_\+final}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}elemento)
+\begin{DoxyCompactList}\small\item\em Insere um nó já alocado no final da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga4d115438092a762ce00a41f628df1917}{list\+\_\+insert\+\_\+comeco}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}elemento)
+\begin{DoxyCompactList}\small\item\em Insere um nó já alocado no início da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga874d08a425e607ecb57b2df2447247df}{add\+\_\+via\+\_\+terminal}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int argc, char \texorpdfstring{$\ast$}{*}argv\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em Lê argumentos inteiros da linha de comando (argv) e insere no final da lista. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga917b2986aa5a838acf460a98281a20a5}{remove\+\_\+final}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove e desaloca o último elemento da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c}{remove\+\_\+by\+\_\+value}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int value)
+\begin{DoxyCompactList}\small\item\em Busca e remove a primeira ocorrência de um valor inteiro na lista. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_gab92af86da2bd0fdff934fb50e90521c1}{remove\+\_\+by\+\_\+position}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int index)
+\begin{DoxyCompactList}\small\item\em Remove o nó localizado em uma posição específica (indexada a partir de 1). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a}{free\+\_\+list}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera todos os nós da lista encadeada e reinicia seus campos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementação de lista simplesmente encadeada dinâmica para inteiros. 
+
+
+
+\label{group__estrutura__dados_doc-func-members}
+\Hypertarget{group__estrutura__dados_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{group__estrutura__dados_ga874d08a425e607ecb57b2df2447247df}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!add\_via\_terminal@{add\_via\_terminal}}
+\index{add\_via\_terminal@{add\_via\_terminal}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{add\_via\_terminal()}{add\_via\_terminal()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga874d08a425e607ecb57b2df2447247df} 
+void add\+\_\+via\+\_\+terminal (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+Lê argumentos inteiros da linha de comando (argv) e insere no final da lista. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+{\em argc} & Quantidade de argumentos passados ao programa. \\
+\hline
+{\em argv} & Vetor de strings contendo os argumentos de entrada. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!free\_list@{free\_list}}
+\index{free\_list@{free\_list}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{free\_list()}{free\_list()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a} 
+void free\+\_\+list (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Libera todos os nós da lista encadeada e reinicia seus campos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_ga4d115438092a762ce00a41f628df1917}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!list\_insert\_comeco@{list\_insert\_comeco}}
+\index{list\_insert\_comeco@{list\_insert\_comeco}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{list\_insert\_comeco()}{list\_insert\_comeco()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga4d115438092a762ce00a41f628df1917} 
+void list\+\_\+insert\+\_\+comeco (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{elemento}{}\end{DoxyParamCaption})}
+
+
+
+Insere um nó já alocado no início da lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+{\em elemento} & Ponteiro para o nó a ser inserido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!list\_insert\_final@{list\_insert\_final}}
+\index{list\_insert\_final@{list\_insert\_final}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{list\_insert\_final()}{list\_insert\_final()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9} 
+void list\+\_\+insert\+\_\+final (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{elemento}{}\end{DoxyParamCaption})}
+
+
+
+Insere um nó já alocado no final da lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+{\em elemento} & Ponteiro para o nó a ser inserido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_ga0843bbaf041ccd4b1100beb8628e3505}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!list\_print@{list\_print}}
+\index{list\_print@{list\_print}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{list\_print()}{list\_print()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga0843bbaf041ccd4b1100beb8628e3505} 
+void list\+\_\+print (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Imprime todos os elementos da lista encadeada no formato "{}v1 -\/$>$ v2 -\/$>$ NULL"{}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_gab2b640b67d219096f8a99bb52654e257}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!new\_element@{new\_element}}
+\index{new\_element@{new\_element}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{new\_element()}{new\_element()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_gab2b640b67d219096f8a99bb52654e257} 
+struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} new\+\_\+element (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Aloca na memória um novo nó inicializado com o inteiro informado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & Valor inteiro a ser guardado no nó. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Ponteiro para o novo {\ttfamily struct} element, ou NULL se falhar a alocação. 
+\end{DoxyReturn}
+\Hypertarget{group__estrutura__dados_gab92af86da2bd0fdff934fb50e90521c1}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!remove\_by\_position@{remove\_by\_position}}
+\index{remove\_by\_position@{remove\_by\_position}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_position()}{remove\_by\_position()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_gab92af86da2bd0fdff934fb50e90521c1} 
+void remove\+\_\+by\+\_\+position (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Remove o nó localizado em uma posição específica (indexada a partir de 1). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+{\em index} & Posição do elemento a ser removido (1 \texorpdfstring{$<$}{<}= index \texorpdfstring{$<$}{<}= l-\/\texorpdfstring{$>$}{>}n). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!remove\_by\_value@{remove\_by\_value}}
+\index{remove\_by\_value@{remove\_by\_value}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_value()}{remove\_by\_value()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c} 
+void remove\+\_\+by\+\_\+value (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Busca e remove a primeira ocorrência de um valor inteiro na lista. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+{\em value} & Valor inteiro a ser removido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__estrutura__dados_ga917b2986aa5a838acf460a98281a20a5}\index{4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}!remove\_final@{remove\_final}}
+\index{remove\_final@{remove\_final}!4. Estruturas de Dados (Lista Encadeada de Inteiros)@{4. Estruturas de Dados (Lista Encadeada de Inteiros)}}
+\doxysubsubsection{\texorpdfstring{remove\_final()}{remove\_final()}}
+{\footnotesize\ttfamily \label{group__estrutura__dados_ga917b2986aa5a838acf460a98281a20a5} 
+void remove\+\_\+final (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Remove e desaloca o último elemento da lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista. \\
+\hline
+\end{DoxyParams}

@@ -1,0 +1,493 @@
+\doxysection{
+\begin{DoxyEnumerate}
+\item Matrizes e Escalonamento Racional 
+\end{DoxyEnumerate}}
+\hypertarget{group__matrizes}{}\label{group__matrizes}\index{Matrizes e Escalonamento Racional@{Matrizes e Escalonamento Racional}}
+
+
+Estruturas na memória, operações matriciais e escalonamento de matrizes.  
+
+
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}}
+\begin{DoxyCompactList}\small\item\em Representa uma matriz bidimensional de números em ponto flutuante. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}}
+\begin{DoxyCompactList}\small\item\em Representa uma matriz com cada elemento armazenando frações exatas. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structelement__matrix}{element\+\_\+matrix}}
+\begin{DoxyCompactList}\small\item\em Nó de uma lista simplesmente encadeada que referencia uma matriz de frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}}
+\begin{DoxyCompactList}\small\item\em Estrutura de uma lista simplesmente encadeada de matrizes de frações. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gaea28bf703bd6b83801568928f66e3a7b}{matrix\+\_\+new}} (unsigned int l, unsigned int c)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente uma nova matriz de floats zerada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga0ef73845e4a03990dd151868f2f77484}{mat\+\_\+free}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória alocada para uma matriz de números tipo float. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga91a302819eecde05401197086073fa47}{matrix\+\_\+set}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, int i, int j, float valor)
+\begin{DoxyCompactList}\small\item\em Atribui um valor em ponto flutuante na posição (i, j) da matriz. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_gaf7f91f832268e40ccde1cc51e310453b}{matrix\+\_\+lecture}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, int i, int j)
+\begin{DoxyCompactList}\small\item\em Lê o elemento armazenado na posição (i, j) da matriz. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga4854e5347bbc01d21236dce7eb6d9156}{matrix\+\_\+print}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Imprime os elementos de uma matriz de floats formatados no terminal. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga3fadfbc861c5f6a698e180efa8b64bd1}{matrix\+\_\+soma}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Calcula a soma de duas matrizes de mesmas dimensões (A + B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga7ce0f8fdceef027b130ae957336cd9b1}{matrix\+\_\+sub}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Calcula a subtração de duas matrizes de mesmas dimensões (A -\/ B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga411785bab4449445cecb68e6f82f9174}{matrix\+\_\+escalar}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, float escalar)
+\begin{DoxyCompactList}\small\item\em Multiplica todos os elementos de uma matriz por um escalar real. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga3f4613b7fae337a3042832816c30f49f}{matrix\+\_\+mult}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Realiza a multiplicação matricial (A \texorpdfstring{$\ast$}{*} B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga02234274913233257f5dcf47ff195c71}{matrix\+\_\+transposta}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula a matriz transposta (M\texorpdfstring{$^\wedge$}{\string^}T). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gaf75256c4d64ac8f53dc22ddd3fa0819a}{matriz\+\_\+identity}} (int n)
+\begin{DoxyCompactList}\small\item\em Cria e retorna uma nova matriz identidade de ordem n. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga2d70097efa17270ab4a116ee673682b6}{matrix\+\_\+set\+\_\+identity}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Preenche uma matriz quadrada já existente como matriz identidade in-\/place. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_ga184fa1cd1d402c92f2ac7962769bbb7d}{matrix\+\_\+traco}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula o traço de uma matriz quadrada (soma dos elementos da diagonal principal). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_ga4d9d411e3af742feef881d1e49fc8366}{matrix\+\_\+determ}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula o determinante de uma matriz quadrada usando Expansão de Laplace recursiva. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}{mat\+\_\+frac\+\_\+new}} (unsigned int l, unsigned int c)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente uma matriz de frações inicializada com 0/\+1 em todas as células. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\+\_\+set\+\_\+fraction}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m, unsigned int i, unsigned int j, int num, int den)
+\begin{DoxyCompactList}\small\item\em Define uma fração na posição (i, j) da matriz e a simplifica automaticamente. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga106a13c0ba79f7285d77252957a145d7}{matrix\+\_\+print\+\_\+frac}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Imprime uma matriz de frações alinhada em colunas de largura fixa no terminal. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212}{matrix\+\_\+frac\+\_\+escalonar}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-\/\+Jordan). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gac7145dde0d553cdc86e8dcec98e2cdd5}{matrix\+\_\+frac\+\_\+free}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Libera a memória alocada para uma matriz de frações. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}{lista\+\_\+matrix\+\_\+add}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Insere uma matriz de frações ao final da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}{lista\+\_\+matrix\+\_\+escalonar}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Aplica o escalonamento de Gauss-\/\+Jordan em todas as matrizes da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3}{lista\+\_\+matrix\+\_\+print}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime sequencialmente todas as matrizes armazenadas na lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745}{lista\+\_\+matrix\+\_\+free}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Desaloca todas as matrizes e nós da lista encadeada e reinicia o descritor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Estruturas na memória, operações matriciais e escalonamento de matrizes. 
+
+
+
+\label{group__matrizes_doc-func-members}
+\Hypertarget{group__matrizes_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!lista\_matrix\_add@{lista\_matrix\_add}}
+\index{lista\_matrix\_add@{lista\_matrix\_add}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{lista\_matrix\_add()}{lista\_matrix\_add()}}
+{\footnotesize\ttfamily \label{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71} 
+void lista\+\_\+matrix\+\_\+add (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Insere uma matriz de frações ao final da lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista de matrizes. \\
+\hline
+{\em m} & Ponteiro para a matriz de frações a ser adicionada. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!lista\_matrix\_escalonar@{lista\_matrix\_escalonar}}
+\index{lista\_matrix\_escalonar@{lista\_matrix\_escalonar}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{lista\_matrix\_escalonar()}{lista\_matrix\_escalonar()}}
+{\footnotesize\ttfamily \label{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953} 
+void lista\+\_\+matrix\+\_\+escalonar (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Aplica o escalonamento de Gauss-\/\+Jordan em todas as matrizes da lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Lista de matrizes. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!lista\_matrix\_free@{lista\_matrix\_free}}
+\index{lista\_matrix\_free@{lista\_matrix\_free}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{lista\_matrix\_free()}{lista\_matrix\_free()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745} 
+void lista\+\_\+matrix\+\_\+free (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Desaloca todas as matrizes e nós da lista encadeada e reinicia o descritor. 
+
+\begin{DoxyNote}{Note}
+Não executa {\ttfamily free(l)}, permitindo que {\ttfamily struct} \doxylink{structlista__matrix}{lista\+\_\+matrix} seja declarada na stack. 
+\end{DoxyNote}
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Minha lista de matrizes. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!lista\_matrix\_print@{lista\_matrix\_print}}
+\index{lista\_matrix\_print@{lista\_matrix\_print}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{lista\_matrix\_print()}{lista\_matrix\_print()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3} 
+void lista\+\_\+matrix\+\_\+print (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+
+
+Imprime sequencialmente todas as matrizes armazenadas na lista encadeada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Ponteiro para o descritor da lista de matrizes. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!mat\_frac\_new@{mat\_frac\_new}}
+\index{mat\_frac\_new@{mat\_frac\_new}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{mat\_frac\_new()}{mat\_frac\_new()}}
+{\footnotesize\ttfamily \label{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85} 
+struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*} mat\+\_\+frac\+\_\+new (\begin{DoxyParamCaption}\item[{unsigned int}]{l}{, }\item[{unsigned int}]{c}{}\end{DoxyParamCaption})}
+
+
+
+Aloca dinamicamente uma matriz de frações inicializada com 0/\+1 em todas as células. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Número de linhas da matriz. \\
+\hline
+{\em c} & Número de colunas da matriz. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Ponteiro para a nova {\ttfamily struct} \doxylink{structmatrix__fraction}{matrix\+\_\+fraction}, ou NULL se falhar a alocação. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga0ef73845e4a03990dd151868f2f77484}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!mat\_free@{mat\_free}}
+\index{mat\_free@{mat\_free}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{mat\_free()}{mat\_free()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga0ef73845e4a03990dd151868f2f77484} 
+void mat\+\_\+free (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Libera toda a memória alocada para uma matriz de números tipo float. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz a ser desalocada. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga4d9d411e3af742feef881d1e49fc8366}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_determ@{matrix\_determ}}
+\index{matrix\_determ@{matrix\_determ}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_determ()}{matrix\_determ()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga4d9d411e3af742feef881d1e49fc8366} 
+float matrix\+\_\+determ (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o determinante de uma matriz quadrada usando Expansão de Laplace recursiva. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz quadrada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor do determinante, ou 0.\+0 se a matriz for inválida ou não quadrada. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga411785bab4449445cecb68e6f82f9174}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_escalar@{matrix\_escalar}}
+\index{matrix\_escalar@{matrix\_escalar}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_escalar()}{matrix\_escalar()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga411785bab4449445cecb68e6f82f9174} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+escalar (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{, }\item[{float}]{escalar}{}\end{DoxyParamCaption})}
+
+
+
+Multiplica todos os elementos de uma matriz por um escalar real. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz original. \\
+\hline
+{\em escalar} & Fator multiplicativo real. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nova matriz escalada, ou NULL se {\ttfamily m} for NULL. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_frac\_escalonar@{matrix\_frac\_escalonar}}
+\index{matrix\_frac\_escalonar@{matrix\_frac\_escalonar}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_frac\_escalonar()}{matrix\_frac\_escalonar()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212} 
+void matrix\+\_\+frac\+\_\+escalonar (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-\/\+Jordan). 
+
+Executa in-\/place: pivoteamento parcial, normalização do pivô em 1/\+1 e zeramento dos elementos acima e abaixo da diagonal principal com aritmética racional exata. 
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz de frações a ser escalonada. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_gac7145dde0d553cdc86e8dcec98e2cdd5}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_frac\_free@{matrix\_frac\_free}}
+\index{matrix\_frac\_free@{matrix\_frac\_free}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_frac\_free()}{matrix\_frac\_free()}}
+{\footnotesize\ttfamily \label{group__matrizes_gac7145dde0d553cdc86e8dcec98e2cdd5} 
+void matrix\+\_\+frac\+\_\+free (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Libera a memória alocada para uma matriz de frações. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz a ser desalocada. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_gaf7f91f832268e40ccde1cc51e310453b}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_lecture@{matrix\_lecture}}
+\index{matrix\_lecture@{matrix\_lecture}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_lecture()}{matrix\_lecture()}}
+{\footnotesize\ttfamily \label{group__matrizes_gaf7f91f832268e40ccde1cc51e310453b} 
+float matrix\+\_\+lecture (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{, }\item[{int}]{i}{, }\item[{int}]{j}{}\end{DoxyParamCaption})}
+
+
+
+Lê o elemento armazenado na posição (i, j) da matriz. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz. \\
+\hline
+{\em i} & Índice da linha. \\
+\hline
+{\em j} & Índice da coluna. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor armazenado em (i, j), ou 0.\+0 se o ponteiro ou os índices forem inválidos. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga3f4613b7fae337a3042832816c30f49f}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_mult@{matrix\_mult}}
+\index{matrix\_mult@{matrix\_mult}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_mult()}{matrix\_mult()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga3f4613b7fae337a3042832816c30f49f} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+mult (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Realiza a multiplicação matricial (A \texorpdfstring{$\ast$}{*} B). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Ponteiro para a matriz à esquerda (dimensão m x n). \\
+\hline
+{\em b} & Ponteiro para a matriz à direita (dimensão n x p). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nova matriz produto (dimensão m x p), ou NULL se {\ttfamily a-\/\texorpdfstring{$>$}{>}c} != {\ttfamily b-\/\texorpdfstring{$>$}{>}l}. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_gaea28bf703bd6b83801568928f66e3a7b}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_new@{matrix\_new}}
+\index{matrix\_new@{matrix\_new}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_new()}{matrix\_new()}}
+{\footnotesize\ttfamily \label{group__matrizes_gaea28bf703bd6b83801568928f66e3a7b} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+new (\begin{DoxyParamCaption}\item[{unsigned int}]{l}{, }\item[{unsigned int}]{c}{}\end{DoxyParamCaption})}
+
+
+
+Aloca dinamicamente uma nova matriz de floats zerada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em l} & Quantidade de linhas (deve ser \texorpdfstring{$>$}{>} 0). \\
+\hline
+{\em c} & Quantidade de colunas (deve ser \texorpdfstring{$>$}{>} 0). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Ponteiro para a nova {\ttfamily struct} matrix alocada, ou NULL em caso de erro ou dimensão inválida. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga4854e5347bbc01d21236dce7eb6d9156}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_print@{matrix\_print}}
+\index{matrix\_print@{matrix\_print}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_print()}{matrix\_print()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga4854e5347bbc01d21236dce7eb6d9156} 
+void matrix\+\_\+print (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Imprime os elementos de uma matriz de floats formatados no terminal. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz a ser exibida. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga106a13c0ba79f7285d77252957a145d7}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_print\_frac@{matrix\_print\_frac}}
+\index{matrix\_print\_frac@{matrix\_print\_frac}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_print\_frac()}{matrix\_print\_frac()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga106a13c0ba79f7285d77252957a145d7} 
+void matrix\+\_\+print\+\_\+frac (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Imprime uma matriz de frações alinhada em colunas de largura fixa no terminal. 
+
+Exibe apenas o numerador quando o denominador for igual a 1. 
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz de frações. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga91a302819eecde05401197086073fa47}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_set@{matrix\_set}}
+\index{matrix\_set@{matrix\_set}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_set()}{matrix\_set()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga91a302819eecde05401197086073fa47} 
+void matrix\+\_\+set (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{, }\item[{int}]{i}{, }\item[{int}]{j}{, }\item[{float}]{valor}{}\end{DoxyParamCaption})}
+
+
+
+Atribui um valor em ponto flutuante na posição (i, j) da matriz. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz de destino. \\
+\hline
+{\em i} & Índice da linha (0 \texorpdfstring{$<$}{<}= i \texorpdfstring{$<$}{<} m-\/\texorpdfstring{$>$}{>}l). \\
+\hline
+{\em j} & Índice da coluna (0 \texorpdfstring{$<$}{<}= j \texorpdfstring{$<$}{<} m-\/\texorpdfstring{$>$}{>}c). \\
+\hline
+{\em valor} & Valor real a ser gravado. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_set\_fraction@{matrix\_set\_fraction}}
+\index{matrix\_set\_fraction@{matrix\_set\_fraction}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_set\_fraction()}{matrix\_set\_fraction()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e} 
+void matrix\+\_\+set\+\_\+fraction (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}}]{m}{, }\item[{unsigned int}]{i}{, }\item[{unsigned int}]{j}{, }\item[{int}]{num}{, }\item[{int}]{den}{}\end{DoxyParamCaption})}
+
+
+
+Define uma fração na posição (i, j) da matriz e a simplifica automaticamente. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz de frações. \\
+\hline
+{\em i} & Índice da linha (0 \texorpdfstring{$<$}{<}= i \texorpdfstring{$<$}{<} m-\/\texorpdfstring{$>$}{>}l). \\
+\hline
+{\em j} & Índice da coluna (0 \texorpdfstring{$<$}{<}= j \texorpdfstring{$<$}{<} m-\/\texorpdfstring{$>$}{>}c). \\
+\hline
+{\em num} & Numerador da fração. \\
+\hline
+{\em den} & Denominador da fração (ignora a operação se den == 0). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga2d70097efa17270ab4a116ee673682b6}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_set\_identity@{matrix\_set\_identity}}
+\index{matrix\_set\_identity@{matrix\_set\_identity}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_set\_identity()}{matrix\_set\_identity()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga2d70097efa17270ab4a116ee673682b6} 
+void matrix\+\_\+set\+\_\+identity (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Preenche uma matriz quadrada já existente como matriz identidade in-\/place. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz quadrada (m-\/\texorpdfstring{$>$}{>}l == m-\/\texorpdfstring{$>$}{>}c). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__matrizes_ga3fadfbc861c5f6a698e180efa8b64bd1}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_soma@{matrix\_soma}}
+\index{matrix\_soma@{matrix\_soma}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_soma()}{matrix\_soma()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga3fadfbc861c5f6a698e180efa8b64bd1} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+soma (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a soma de duas matrizes de mesmas dimensões (A + B). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Ponteiro para a primeira matriz. \\
+\hline
+{\em b} & Ponteiro para a segunda matriz. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nova matriz resultante da soma, ou NULL se as dimensões forem incompatíveis. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga7ce0f8fdceef027b130ae957336cd9b1}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_sub@{matrix\_sub}}
+\index{matrix\_sub@{matrix\_sub}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_sub()}{matrix\_sub()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga7ce0f8fdceef027b130ae957336cd9b1} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+sub (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a subtração de duas matrizes de mesmas dimensões (A -\/ B). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Ponteiro para a primeira matriz A. \\
+\hline
+{\em b} & Ponteiro para a segunda matriz B. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nova matriz resultante da diferença, ou NULL se as dimensões forem incompatíveis. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga184fa1cd1d402c92f2ac7962769bbb7d}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_traco@{matrix\_traco}}
+\index{matrix\_traco@{matrix\_traco}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_traco()}{matrix\_traco()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga184fa1cd1d402c92f2ac7962769bbb7d} 
+float matrix\+\_\+traco (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o traço de uma matriz quadrada (soma dos elementos da diagonal principal). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz quadrada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Soma da diagonal principal, ou 0.\+0 se a matriz não for quadrada ou for NULL. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_ga02234274913233257f5dcf47ff195c71}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matrix\_transposta@{matrix\_transposta}}
+\index{matrix\_transposta@{matrix\_transposta}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matrix\_transposta()}{matrix\_transposta()}}
+{\footnotesize\ttfamily \label{group__matrizes_ga02234274913233257f5dcf47ff195c71} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matrix\+\_\+transposta (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a matriz transposta (M\texorpdfstring{$^\wedge$}{\string^}T). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Ponteiro para a matriz original (dimensão l x c). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nova matriz transposta (dimensão c x l), ou NULL se {\ttfamily m} for NULL. 
+\end{DoxyReturn}
+\Hypertarget{group__matrizes_gaf75256c4d64ac8f53dc22ddd3fa0819a}\index{2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}!matriz\_identity@{matriz\_identity}}
+\index{matriz\_identity@{matriz\_identity}!2. Matrizes e Escalonamento Racional@{2. Matrizes e Escalonamento Racional}}
+\doxysubsubsection{\texorpdfstring{matriz\_identity()}{matriz\_identity()}}
+{\footnotesize\ttfamily \label{group__matrizes_gaf75256c4d64ac8f53dc22ddd3fa0819a} 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} matriz\+\_\+identity (\begin{DoxyParamCaption}\item[{int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Cria e retorna uma nova matriz identidade de ordem n. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Dimensão da matriz quadrada (n x n). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Ponteiro para a matriz identidade alocada, ou NULL em caso de falha de alocação. 
+\end{DoxyReturn}

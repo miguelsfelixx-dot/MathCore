@@ -1,0 +1,287 @@
+\doxysection{
+\begin{DoxyEnumerate}
+\item Teoria dos Números e Combinatória 
+\end{DoxyEnumerate}}
+\hypertarget{group__teoria__numeros}{}\label{group__teoria__numeros}\index{Teoria dos Números e Combinatória@{Teoria dos Números e Combinatória}}
+
+
+Funções de Máximo Divisor Comum, retornar se o número é primo ou não, contagem combinatória, Fibonacci e progressões.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a}{mdc}} (int a, int b)
+\begin{DoxyCompactList}\small\item\em Calcula o Máximo Divisor Comum (MDC) entre dois inteiros pelo Algoritmo de Euclides. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e}{mmc}} (int a, int b)
+\begin{DoxyCompactList}\small\item\em Calcula o Mínimo Múltiplo Comum (MMC) entre dois inteiros. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44}{fatorial}} (unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o fatorial de um número natural (n!). \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a}{primo}} (int n)
+\begin{DoxyCompactList}\small\item\em Verifica se um número inteiro é primo. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d}{arranjo\+\_\+simples}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de arranjos simples A(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3}{combinacao\+\_\+simples}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de combinações simples C(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_gab1f8101a046f16f85544553cff371e3c}{combinacao\+\_\+repeticao}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de combinações com repetição CR(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga4027b1cb6d562d8e79859e4730c2f0bf}{arranjo\+\_\+repeticao}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de arranjos com repetição AR(n, p) = n\texorpdfstring{$^\wedge$}{\string^}p. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c}{fibonacci}} (unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o n-\/ésimo termo da sequência de Fibonacci. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_gae8b4acd2e5d2da1c288adb52052ac0bd}{pa\+\_\+termo}} (float a1, float r, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o n-\/ésimo termo de uma Progressão Aritmética (PA). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72}{pa\+\_\+soma}} (float a1, float r, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a soma dos n primeiros termos de uma Progressão Aritmética (PA). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22}{pg\+\_\+soma}} (float a1, float q, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a soma dos n primeiros termos de uma Progressão Geométrica (PG). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Funções de Máximo Divisor Comum, retornar se o número é primo ou não, contagem combinatória, Fibonacci e progressões. 
+
+
+
+\label{group__teoria__numeros_doc-func-members}
+\Hypertarget{group__teoria__numeros_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{group__teoria__numeros_ga4027b1cb6d562d8e79859e4730c2f0bf}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!arranjo\_repeticao@{arranjo\_repeticao}}
+\index{arranjo\_repeticao@{arranjo\_repeticao}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{arranjo\_repeticao()}{arranjo\_repeticao()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga4027b1cb6d562d8e79859e4730c2f0bf} 
+unsigned long arranjo\+\_\+repeticao (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{, }\item[{unsigned int}]{p}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o número de arranjos com repetição AR(n, p) = n\texorpdfstring{$^\wedge$}{\string^}p. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Base (quantidade de elementos disponíveis). \\
+\hline
+{\em p} & Expoente (quantidade de posições). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Resultado de n elevado a p. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!arranjo\_simples@{arranjo\_simples}}
+\index{arranjo\_simples@{arranjo\_simples}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{arranjo\_simples()}{arranjo\_simples()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d} 
+unsigned long arranjo\+\_\+simples (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{, }\item[{unsigned int}]{p}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o número de arranjos simples A(n, p). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Total de elementos disponíveis. \\
+\hline
+{\em p} & Quantidade de elementos escolhidos e ordenados. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor de n! / (n -\/ p)!, ou 0 se p \texorpdfstring{$>$}{>} n. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_gab1f8101a046f16f85544553cff371e3c}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!combinacao\_repeticao@{combinacao\_repeticao}}
+\index{combinacao\_repeticao@{combinacao\_repeticao}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{combinacao\_repeticao()}{combinacao\_repeticao()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_gab1f8101a046f16f85544553cff371e3c} 
+unsigned long combinacao\+\_\+repeticao (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{, }\item[{unsigned int}]{p}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o número de combinações com repetição CR(n, p). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Total de tipos de elementos disponíveis. \\
+\hline
+{\em p} & Quantidade de escolhas permitidas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor de C(n + p -\/ 1, p). 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!combinacao\_simples@{combinacao\_simples}}
+\index{combinacao\_simples@{combinacao\_simples}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{combinacao\_simples()}{combinacao\_simples()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3} 
+unsigned long combinacao\+\_\+simples (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{, }\item[{unsigned int}]{p}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o número de combinações simples C(n, p). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Total de elementos disponíveis. \\
+\hline
+{\em p} & Tamanho de cada subconjunto. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Coeficiente binomial C(n, p), ou 0 se p \texorpdfstring{$>$}{>} n. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!fatorial@{fatorial}}
+\index{fatorial@{fatorial}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{fatorial()}{fatorial()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44} 
+unsigned long fatorial (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o fatorial de um número natural (n!). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Número inteiro não negativo. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Resultado de n! (retorna 1 para n \texorpdfstring{$<$}{<}= 1). 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!fibonacci@{fibonacci}}
+\index{fibonacci@{fibonacci}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{fibonacci()}{fibonacci()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c} 
+unsigned long fibonacci (\begin{DoxyParamCaption}\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o n-\/ésimo termo da sequência de Fibonacci. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Índice do termo desejado (F(0) = 0, F(1) = 1). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor do n-\/ésimo número de Fibonacci. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!mdc@{mdc}}
+\index{mdc@{mdc}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{mdc()}{mdc()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a} 
+int mdc (\begin{DoxyParamCaption}\item[{int}]{a}{, }\item[{int}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o Máximo Divisor Comum (MDC) entre dois inteiros pelo Algoritmo de Euclides. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Primeiro inteiro. \\
+\hline
+{\em b} & Segundo inteiro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor não negativo correspondente ao MDC(\texorpdfstring{$\vert$}{|}a\texorpdfstring{$\vert$}{|}, \texorpdfstring{$\vert$}{|}b\texorpdfstring{$\vert$}{|}). 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!mmc@{mmc}}
+\index{mmc@{mmc}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{mmc()}{mmc()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e} 
+int mmc (\begin{DoxyParamCaption}\item[{int}]{a}{, }\item[{int}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o Mínimo Múltiplo Comum (MMC) entre dois inteiros. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Primeiro inteiro. \\
+\hline
+{\em b} & Segundo inteiro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor do MMC(\texorpdfstring{$\vert$}{|}a\texorpdfstring{$\vert$}{|}, \texorpdfstring{$\vert$}{|}b\texorpdfstring{$\vert$}{|}), ou 0 se algum dos argumentos for zero. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!pa\_soma@{pa\_soma}}
+\index{pa\_soma@{pa\_soma}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{pa\_soma()}{pa\_soma()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72} 
+float pa\+\_\+soma (\begin{DoxyParamCaption}\item[{float}]{a1}{, }\item[{float}]{r}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a soma dos n primeiros termos de uma Progressão Aritmética (PA). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a1} & Primeiro termo da PA. \\
+\hline
+{\em r} & Razão da PA. \\
+\hline
+{\em n} & Quantidade de termos a somar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Soma S\+\_\+n da PA, ou 0.\+0 se n == 0. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_gae8b4acd2e5d2da1c288adb52052ac0bd}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!pa\_termo@{pa\_termo}}
+\index{pa\_termo@{pa\_termo}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{pa\_termo()}{pa\_termo()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_gae8b4acd2e5d2da1c288adb52052ac0bd} 
+float pa\+\_\+termo (\begin{DoxyParamCaption}\item[{float}]{a1}{, }\item[{float}]{r}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o n-\/ésimo termo de uma Progressão Aritmética (PA). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a1} & Primeiro termo da PA. \\
+\hline
+{\em r} & Razão da PA. \\
+\hline
+{\em n} & Posição do termo desejado (n \texorpdfstring{$>$}{>}= 1). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Valor do termo a\+\_\+n, ou 0.\+0 se n == 0. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!pg\_soma@{pg\_soma}}
+\index{pg\_soma@{pg\_soma}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{pg\_soma()}{pg\_soma()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22} 
+float pg\+\_\+soma (\begin{DoxyParamCaption}\item[{float}]{a1}{, }\item[{float}]{q}{, }\item[{unsigned int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a soma dos n primeiros termos de uma Progressão Geométrica (PG). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a1} & Primeiro termo da PG. \\
+\hline
+{\em q} & Razão da PG. \\
+\hline
+{\em n} & Quantidade de termos a somar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Soma S\+\_\+n da PG, ou 0.\+0 se n == 0. 
+\end{DoxyReturn}
+\Hypertarget{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a}\index{3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}!primo@{primo}}
+\index{primo@{primo}!3. Teoria dos Números e Combinatória@{3. Teoria dos Números e Combinatória}}
+\doxysubsubsection{\texorpdfstring{primo()}{primo()}}
+{\footnotesize\ttfamily \label{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a} 
+int primo (\begin{DoxyParamCaption}\item[{int}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se um número inteiro é primo. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Número inteiro a ser testado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se {\ttfamily n} for primo; 0 caso contrário. 
+\end{DoxyReturn}

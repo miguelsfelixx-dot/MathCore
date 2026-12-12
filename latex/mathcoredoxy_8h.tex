@@ -1,0 +1,131 @@
+\doxysection{mathcoredoxy.\+h File Reference}
+\hypertarget{mathcoredoxy_8h}{}\label{mathcoredoxy_8h}\index{mathcoredoxy.h@{mathcoredoxy.h}}
+{\ttfamily \+\#include $<$math.\+h$>$}\newline
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$stdlib.\+h$>$}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}}
+\begin{DoxyCompactList}\small\item\em Representa um número racional na forma de fração (num / den). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}}
+\begin{DoxyCompactList}\small\item\em Representa uma matriz bidimensional de números em ponto flutuante. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}}
+\begin{DoxyCompactList}\small\item\em Representa uma matriz com cada elemento armazenando frações exatas. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structelement__matrix}{element\+\_\+matrix}}
+\begin{DoxyCompactList}\small\item\em Nó de uma lista simplesmente encadeada que referencia uma matriz de frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}}
+\begin{DoxyCompactList}\small\item\em Estrutura de uma lista simplesmente encadeada de matrizes de frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structelement}{element}}
+\begin{DoxyCompactList}\small\item\em Nó de uma lista simplesmente encadeada contendo um valor inteiro. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structlista}{lista}}
+\begin{DoxyCompactList}\small\item\em Descritor de uma lista simplesmente encadeada de inteiros. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217}{soma\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a soma exata de duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}{simp\+\_\+fraction}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} f)
+\begin{DoxyCompactList}\small\item\em Reduz uma fração aos seus menores termos e normaliza o sinal. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408}{sub\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a subtração exata entre duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03}{mult\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula o produto exato entre duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881}{div\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a divisão exata entre duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gaea28bf703bd6b83801568928f66e3a7b}{matrix\+\_\+new}} (unsigned int l, unsigned int c)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente uma nova matriz de floats zerada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga0ef73845e4a03990dd151868f2f77484}{mat\+\_\+free}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória alocada para uma matriz de números tipo float. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga91a302819eecde05401197086073fa47}{matrix\+\_\+set}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, int i, int j, float valor)
+\begin{DoxyCompactList}\small\item\em Atribui um valor em ponto flutuante na posição (i, j) da matriz. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_gaf7f91f832268e40ccde1cc51e310453b}{matrix\+\_\+lecture}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, int i, int j)
+\begin{DoxyCompactList}\small\item\em Lê o elemento armazenado na posição (i, j) da matriz. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga4854e5347bbc01d21236dce7eb6d9156}{matrix\+\_\+print}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Imprime os elementos de uma matriz de floats formatados no terminal. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga3fadfbc861c5f6a698e180efa8b64bd1}{matrix\+\_\+soma}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Calcula a soma de duas matrizes de mesmas dimensões (A + B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga7ce0f8fdceef027b130ae957336cd9b1}{matrix\+\_\+sub}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Calcula a subtração de duas matrizes de mesmas dimensões (A -\/ B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga411785bab4449445cecb68e6f82f9174}{matrix\+\_\+escalar}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m, float escalar)
+\begin{DoxyCompactList}\small\item\em Multiplica todos os elementos de uma matriz por um escalar real. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga3f4613b7fae337a3042832816c30f49f}{matrix\+\_\+mult}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}a, struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}b)
+\begin{DoxyCompactList}\small\item\em Realiza a multiplicação matricial (A \texorpdfstring{$\ast$}{*} B). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_ga02234274913233257f5dcf47ff195c71}{matrix\+\_\+transposta}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula a matriz transposta (M\texorpdfstring{$^\wedge$}{\string^}T). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gaf75256c4d64ac8f53dc22ddd3fa0819a}{matriz\+\_\+identity}} (int n)
+\begin{DoxyCompactList}\small\item\em Cria e retorna uma nova matriz identidade de ordem n. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga2d70097efa17270ab4a116ee673682b6}{matrix\+\_\+set\+\_\+identity}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Preenche uma matriz quadrada já existente como matriz identidade in-\/place. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_ga184fa1cd1d402c92f2ac7962769bbb7d}{matrix\+\_\+traco}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula o traço de uma matriz quadrada (soma dos elementos da diagonal principal). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__matrizes_ga4d9d411e3af742feef881d1e49fc8366}{matrix\+\_\+determ}} (struct \doxymbox{\hyperlink{structmatrix}{matrix}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Calcula o determinante de uma matriz quadrada usando Expansão de Laplace recursiva. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}{mat\+\_\+frac\+\_\+new}} (unsigned int l, unsigned int c)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente uma matriz de frações inicializada com 0/\+1 em todas as células. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\+\_\+set\+\_\+fraction}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m, unsigned int i, unsigned int j, int num, int den)
+\begin{DoxyCompactList}\small\item\em Define uma fração na posição (i, j) da matriz e a simplifica automaticamente. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga106a13c0ba79f7285d77252957a145d7}{matrix\+\_\+print\+\_\+frac}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Imprime uma matriz de frações alinhada em colunas de largura fixa no terminal. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212}{matrix\+\_\+frac\+\_\+escalonar}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-\/\+Jordan). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gac7145dde0d553cdc86e8dcec98e2cdd5}{matrix\+\_\+frac\+\_\+free}} (struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Libera a memória alocada para uma matriz de frações. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}{lista\+\_\+matrix\+\_\+add}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structmatrix__fraction}{matrix\+\_\+fraction}} \texorpdfstring{$\ast$}{*}m)
+\begin{DoxyCompactList}\small\item\em Insere uma matriz de frações ao final da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}{lista\+\_\+matrix\+\_\+escalonar}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Aplica o escalonamento de Gauss-\/\+Jordan em todas as matrizes da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3}{lista\+\_\+matrix\+\_\+print}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime sequencialmente todas as matrizes armazenadas na lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745}{lista\+\_\+matrix\+\_\+free}} (struct \doxymbox{\hyperlink{structlista__matrix}{lista\+\_\+matrix}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Desaloca todas as matrizes e nós da lista encadeada e reinicia o descritor. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a}{mdc}} (int a, int b)
+\begin{DoxyCompactList}\small\item\em Calcula o Máximo Divisor Comum (MDC) entre dois inteiros pelo Algoritmo de Euclides. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e}{mmc}} (int a, int b)
+\begin{DoxyCompactList}\small\item\em Calcula o Mínimo Múltiplo Comum (MMC) entre dois inteiros. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44}{fatorial}} (unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o fatorial de um número natural (n!). \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a}{primo}} (int n)
+\begin{DoxyCompactList}\small\item\em Verifica se um número inteiro é primo. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d}{arranjo\+\_\+simples}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de arranjos simples A(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3}{combinacao\+\_\+simples}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de combinações simples C(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_gab1f8101a046f16f85544553cff371e3c}{combinacao\+\_\+repeticao}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de combinações com repetição CR(n, p). \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga4027b1cb6d562d8e79859e4730c2f0bf}{arranjo\+\_\+repeticao}} (unsigned int n, unsigned int p)
+\begin{DoxyCompactList}\small\item\em Calcula o número de arranjos com repetição AR(n, p) = n\texorpdfstring{$^\wedge$}{\string^}p. \end{DoxyCompactList}\item 
+unsigned long \doxymbox{\hyperlink{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c}{fibonacci}} (unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o n-\/ésimo termo da sequência de Fibonacci. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_gae8b4acd2e5d2da1c288adb52052ac0bd}{pa\+\_\+termo}} (float a1, float r, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula o n-\/ésimo termo de uma Progressão Aritmética (PA). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72}{pa\+\_\+soma}} (float a1, float r, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a soma dos n primeiros termos de uma Progressão Aritmética (PA). \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22}{pg\+\_\+soma}} (float a1, float q, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a soma dos n primeiros termos de uma Progressão Geométrica (PG). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga0843bbaf041ccd4b1100beb8628e3505}{list\+\_\+print}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime todos os elementos da lista encadeada no formato "{}v1 -\/$>$ v2 -\/$>$ NULL"{}. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{group__estrutura__dados_gab2b640b67d219096f8a99bb52654e257}{new\+\_\+element}} (int value)
+\begin{DoxyCompactList}\small\item\em Aloca na memória um novo nó inicializado com o inteiro informado. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9}{list\+\_\+insert\+\_\+final}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}elemento)
+\begin{DoxyCompactList}\small\item\em Insere um nó já alocado no final da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga4d115438092a762ce00a41f628df1917}{list\+\_\+insert\+\_\+comeco}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, struct \doxymbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}elemento)
+\begin{DoxyCompactList}\small\item\em Insere um nó já alocado no início da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga874d08a425e607ecb57b2df2447247df}{add\+\_\+via\+\_\+terminal}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int argc, char \texorpdfstring{$\ast$}{*}argv\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em Lê argumentos inteiros da linha de comando (argv) e insere no final da lista. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga917b2986aa5a838acf460a98281a20a5}{remove\+\_\+final}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove e desaloca o último elemento da lista encadeada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c}{remove\+\_\+by\+\_\+value}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int value)
+\begin{DoxyCompactList}\small\item\em Busca e remove a primeira ocorrência de um valor inteiro na lista. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_gab92af86da2bd0fdff934fb50e90521c1}{remove\+\_\+by\+\_\+position}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l, int index)
+\begin{DoxyCompactList}\small\item\em Remove o nó localizado em uma posição específica (indexada a partir de 1). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a}{free\+\_\+list}} (struct \doxymbox{\hyperlink{structlista}{lista}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera todos os nós da lista encadeada e reinicia seus campos. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30}{media}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a média aritmética simples de um vetor de floats. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_gabc05fcb3bc3390233dba68be00e80079}{mediana}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a mediana de um vetor de floats sem alterar o vetor original. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a}{media\+\_\+ponderada}} (float \texorpdfstring{$\ast$}{*}v, float \texorpdfstring{$\ast$}{*}pesos, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Calcula a média aritmética ponderada de um vetor de valores e seus respectivos pesos. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c}{moda}} (float \texorpdfstring{$\ast$}{*}v, unsigned int n)
+\begin{DoxyCompactList}\small\item\em Determina a moda (valor de maior frequência absoluta) de um vetor de floats. \end{DoxyCompactList}\end{DoxyCompactItemize}

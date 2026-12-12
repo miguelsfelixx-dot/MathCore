@@ -1,0 +1,91 @@
+\chapter{Math\+Core — Biblioteca de Matemática Elementar \& Álgebra Linear Exata em C }
+\hypertarget{index}{}\label{index}\index{MathCore — Biblioteca de Matemática Elementar \& Álgebra Linear Exata em C@{MathCore — Biblioteca de Matemática Elementar \& Álgebra Linear Exata em C}}
+\hypertarget{index_intro}{}\doxysection{\texorpdfstring{Visão Geral}{Visão Geral}}\label{index_intro}
+A {\bfseries{Math\+Core}} é uma biblioteca modular desenvolvida em linguagem C que reúne funções de {\bfseries{Teoria dos Números}}, {\bfseries{Combinatória}}, {\bfseries{Aritmética Racional Exata}}, {\bfseries{Estruturas de Dados Dinâmicas}}, Estatística Descritiva e Álgebra Linear(matrizes), culminando em um motor de escalonamento de Gauss-\/\+Jordan para listas simplesmente encadeadas de matrizes compostas por frações.
+
+O projeto foi estruturado para eliminar erros de arredondamento quando usado divisões com pontos flutuantes, aumentando a precisão dos cálculos.\hypertarget{index_destaques}{}\doxysection{\texorpdfstring{Destaques Técnicos}{Destaques Técnicos}}\label{index_destaques}
+
+\begin{DoxyItemize}
+\item Precisão Racional: Toda operação matricial fracionária opera sobre numerador e denominador inteiros, chamando \doxylink{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}{simp\+\_\+fraction()} após cada passo elemental para evitar estouro de inteiros e manter todas as frações na forma irredutível.
+\item Matrizes são alocadas como um único vetor linear ({\ttfamily l \texorpdfstring{$\ast$}{*} c}) pela fórmula m-\/\texorpdfstring{$>$}{>}v\+[i \texorpdfstring{$\ast$}{*} m-\/\texorpdfstring{$>$}{>}c + j] e liberação completa com apenas duas chamadas a free().
+\item A lista encadeada (struct \doxylink{structlista__matrix}{lista\+\_\+matrix}) armazena ponteiros para matrizes de n dimensões e aplica a eliminação de Gauss-\/\+Jordan diretamente na memória.
+\end{DoxyItemize}\hypertarget{index_modulos}{}\doxysection{\texorpdfstring{Módulos da Biblioteca}{Módulos da Biblioteca}}\label{index_modulos}
+
+\begin{DoxyTable}{3}{}{}{1}
+\SetCell{bg=\tableheadbgcolor,font=\bfseries}Módulo  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Principais Estruturas e Funções  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Finalidade  \\
+{\bfseries{1. Álgebra e Frações}}  &struct fraction, \doxylink{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217}{soma\+\_\+frac()}, \doxylink{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408}{sub\+\_\+frac()}, \doxylink{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03}{mult\+\_\+frac()}, \doxylink{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881}{div\+\_\+frac()}, \doxylink{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}{simp\+\_\+fraction()}  &Aritmética racional exata com simplificação automática por MDC/\+\+MMC.  \\
+{\bfseries{2. Matrizes \& Escalonamento}}  &struct matrix, struct \doxylink{structmatrix__fraction}{matrix\+\_\+fraction}, struct \doxylink{structlista__matrix}{lista\+\_\+matrix}, \doxylink{group__matrizes_ga2b2a8f72bc5d10b193c40ab66e34e212}{matrix\+\_\+frac\+\_\+escalonar()}, \doxylink{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}{lista\+\_\+matrix\+\_\+escalonar()}  &Operações matriciais reais/\+racionais e escalonamento Gauss-\/\+Jordan em lote.  \\
+{\bfseries{3. Teoria dos Números}}  &\doxylink{group__teoria__numeros_ga0a30302f4720a1282e1b5fd5dbed015a}{mdc()}, \doxylink{group__teoria__numeros_gaa3d7c552c82bafc4972a6cb1605b028e}{mmc()}, \doxylink{group__teoria__numeros_ga509c2abefce0fa13a97ffc22aa877d44}{fatorial()}, \doxylink{group__teoria__numeros_ga30d47071b258cfef99f4bd7ab1caad2a}{primo()}, \doxylink{group__teoria__numeros_ga09974c2219d3e70c628eb4a326b9619d}{arranjo\+\_\+simples()}, \doxylink{group__teoria__numeros_ga3ed7aff665120c4b1925adb2a8be19d3}{combinacao\+\_\+simples()}, \doxylink{group__teoria__numeros_ga0f2482d5243c1be4d9bbe9f94c9b1d4c}{fibonacci()}, \doxylink{group__teoria__numeros_ga7b5465b9015e9452aeb913512a101c72}{pa\+\_\+soma()}, \doxylink{group__teoria__numeros_ga40542c275c1ce8c93488429bb209be22}{pg\+\_\+soma()}  &Divisibilidade, contagem combinatória, sequências e progressões.  \\
+{\bfseries{4. Estruturas de Dados}}  &struct lista, struct element, \doxylink{group__estrutura__dados_ga186da718a068e05b26a093aa2276ddb9}{list\+\_\+insert\+\_\+final()}, \doxylink{group__estrutura__dados_gaf8ed73031051118d5806f8d964c33e4c}{remove\+\_\+by\+\_\+value()}, \doxylink{group__estrutura__dados_ga7b7219d77dc8ec52154b7890ee30da9a}{free\+\_\+list()}  &Lista simplesmente encadeada dinâmica para inteiros.  \\
+{\bfseries{5. Estatística}}  &\doxylink{group__estatistica_gaf54fe2c3635e178693c6a5481c3ace30}{media()}, \doxylink{group__estatistica_gabc05fcb3bc3390233dba68be00e80079}{mediana()}, \doxylink{group__estatistica_ga8b65b51f84e54ba1d8e9a7c953a0590a}{media\+\_\+ponderada()}, \doxylink{group__estatistica_gac04288d191bc61fdf48bdc1abe89596c}{moda()}  &Medidas de tendência central para conjuntos de dados reais.  \\
+\end{DoxyTable}
+\hypertarget{index_exemplo}{}\doxysection{\texorpdfstring{Exemplo de Aplicação}{Exemplo de Aplicação}}\label{index_exemplo}
+O exemplo abaixo demonstra a criação de uma lista encadeada de matrizes compostas por frações e seu escalonamento simultâneo pelo método de Gauss-\/\+Jordan:
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ "{}mathcore.h"{}}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keywordtype}{int}\ main(\textcolor{keywordtype}{void})\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structlista__matrix}{lista\_matrix}}\ l;}
+\DoxyCodeLine{\ \ \ \ l.\doxymbox{\hyperlink{structlista__matrix_a7dc45ca483d36604abb61c0b5d3ef072}{first}}\ =\ NULL;}
+\DoxyCodeLine{\ \ \ \ l.n\ =\ 0;}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{//\ Cria\ e\ preenche\ a\ Matriz\ 1\ (3x4)\ com\ frações}}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m1\ =\ \doxymbox{\hyperlink{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}{mat\_frac\_new}}(3,\ 4);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 0,\ 0,\ 2,\ 5);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 0,\ 1,\ 1,\ 3);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 0,\ 2,\ -\/1,\ 4);\ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 0,\ 3,\ 33,\ 40);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 1,\ 0,\ -\/3,\ 2);\ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 1,\ 1,\ -\/1,\ 3);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 1,\ 2,\ 2,\ 7);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 1,\ 3,\ -\/39,\ 28);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 2,\ 0,\ -\/2,\ 8);\ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 2,\ 1,\ 1,\ 7);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 2,\ 2,\ 2,\ 3);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m1,\ 2,\ 3,\ -\/41,\ 168);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{//\ Cria\ e\ preenche\ a\ Matriz\ 2\ (2x3)\ com\ frações}}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structmatrix__fraction}{matrix\_fraction}}\ *m2\ =\ \doxymbox{\hyperlink{group__matrizes_gad0f6d788e92e0ce39feb67b06b44ca85}{mat\_frac\_new}}(2,\ 3);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 0,\ 0,\ 1,\ 2);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 0,\ 1,\ 1,\ 3);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 0,\ 2,\ 5,\ 6);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 1,\ 0,\ 2,\ 3);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 1,\ 1,\ -\/1,\ 2);\ \ \doxymbox{\hyperlink{group__matrizes_ga8282afbcecce79b655c6a30b24a8007e}{matrix\_set\_fraction}}(m2,\ 1,\ 2,\ 1,\ 6);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{//\ Encadeia\ as\ matrizes\ e\ escalona\ todas\ em\ lote}}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}{lista\_matrix\_add}}(\&\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}},\ m1);}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_gadd2c97f0dfe4e173b778a7b760deed71}{lista\_matrix\_add}}(\&\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}},\ m2);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_gaa05c01c4bad04bcc1d8db36959765953}{lista\_matrix\_escalonar}}(\&\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga90ca2f58bfe9fcb7df83607b72520fd3}{lista\_matrix\_print}}(\&\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{//\ Libera\ toda\ a\ memória\ alocada}}
+\DoxyCodeLine{\ \ \ \ \doxymbox{\hyperlink{group__matrizes_ga8a9a50bc44d9d3d1a09821374ef10745}{lista\_matrix\_free}}(\&\doxymbox{\hyperlink{structmatrix__fraction_a4683d173af49173641dcfa49e0519a9e}{l}});}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+{\bfseries{Saída obtida no terminal:}} \begin{DoxyVerb} * ANTES DO ESCALONAMENTO
+ * Matriz 1 de 2:
+ *    2/5     1/3    -1/4    33/40
+ *   -3/2    -1/3     2/7   -39/28
+ *   -1/4     1/7     2/3   -41/168
+ *
+ * Matriz 2 de 2:
+ *    1/2     1/3     5/6
+ *    2/3    -1/2     1/6
+ *
+ * DEPOIS DO ESCALONAMENTO
+ * Matriz 1 de 2:
+ *       1       0       0    1/2
+ *       0       1       0    3/2
+ *       0       0       1   -1/2
+ *
+ * Matriz 2 de 2:
+ *       1       0       1
+ *       0       1       1
+ * \end{DoxyVerb}
+\hypertarget{index_compilacao}{}\doxysection{\texorpdfstring{Compilação no Linux}{Compilação no Linux}}\label{index_compilacao}
+
+\begin{DoxyItemize}
+\item {\bfseries{Binário executável:}} {\ttfamily gcc -\/Wall -\/Wextra main.\+c mathcore.\+c -\/o programa -\/lm \&\& ./\+programa}
+\item {\bfseries{Documentação HTML:}} {\ttfamily doxygen Doxyfile} 
+\end{DoxyItemize}

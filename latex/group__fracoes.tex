@@ -1,0 +1,136 @@
+\doxysection{
+\begin{DoxyEnumerate}
+\item Álgebra e Frações 
+\end{DoxyEnumerate}}
+\hypertarget{group__fracoes}{}\label{group__fracoes}\index{Álgebra e Frações@{Álgebra e Frações}}
+
+
+Estruturas e operações aritméticas exatas no conjunto dos números racionais.  
+
+
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}}
+\begin{DoxyCompactList}\small\item\em Representa um número racional na forma de fração (num / den). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217}{soma\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a soma exata de duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}{simp\+\_\+fraction}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} f)
+\begin{DoxyCompactList}\small\item\em Reduz uma fração aos seus menores termos e normaliza o sinal. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408}{sub\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a subtração exata entre duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03}{mult\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula o produto exato entre duas frações. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} \doxymbox{\hyperlink{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881}{div\+\_\+frac}} (struct \doxymbox{\hyperlink{structfraction}{fraction}} a, struct \doxymbox{\hyperlink{structfraction}{fraction}} b)
+\begin{DoxyCompactList}\small\item\em Calcula a divisão exata entre duas frações. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Estruturas e operações aritméticas exatas no conjunto dos números racionais. 
+
+
+
+\label{group__fracoes_doc-func-members}
+\Hypertarget{group__fracoes_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881}\index{1. Álgebra e Frações@{1. Álgebra e Frações}!div\_frac@{div\_frac}}
+\index{div\_frac@{div\_frac}!1. Álgebra e Frações@{1. Álgebra e Frações}}
+\doxysubsubsection{\texorpdfstring{div\_frac()}{div\_frac()}}
+{\footnotesize\ttfamily \label{group__fracoes_ga20920f4bf86c285b3cbecb455e8c7881} 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} div\+\_\+frac (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a divisão exata entre duas frações. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Fração dividendo. \\
+\hline
+{\em b} & Fração divisor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Fração resultante de (a / b) simplificada, ou \{0, 0\} em caso de divisão por zero. 
+\end{DoxyReturn}
+\Hypertarget{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03}\index{1. Álgebra e Frações@{1. Álgebra e Frações}!mult\_frac@{mult\_frac}}
+\index{mult\_frac@{mult\_frac}!1. Álgebra e Frações@{1. Álgebra e Frações}}
+\doxysubsubsection{\texorpdfstring{mult\_frac()}{mult\_frac()}}
+{\footnotesize\ttfamily \label{group__fracoes_ga8ece920c64a461ed8dbb2cf2e2b42c03} 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} mult\+\_\+frac (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o produto exato entre duas frações. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Fração 1. \\
+\hline
+{\em b} & Fração 2. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Fração resultante de (a \texorpdfstring{$\ast$}{*} b) simplificada, ou \{0, 0\} se algum denominador for zero. 
+\end{DoxyReturn}
+\Hypertarget{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c}\index{1. Álgebra e Frações@{1. Álgebra e Frações}!simp\_fraction@{simp\_fraction}}
+\index{simp\_fraction@{simp\_fraction}!1. Álgebra e Frações@{1. Álgebra e Frações}}
+\doxysubsubsection{\texorpdfstring{simp\_fraction()}{simp\_fraction()}}
+{\footnotesize\ttfamily \label{group__fracoes_ga538c25c4d7d15a0ad12d8227f261ef7c} 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} simp\+\_\+fraction (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{f}{}\end{DoxyParamCaption})}
+
+
+
+Reduz uma fração aos seus menores termos e normaliza o sinal. 
+
+Divide numerador e denominador pelo MDC. Se o denominador for negativo, transfere o sinal negativo para o numerador. Se o numerador for zero, define o denominador como 1. 
+\begin{DoxyParams}{Parameters}
+{\em f} & Fração a ser simplificada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Fração resultante simplificada. 
+\end{DoxyReturn}
+\Hypertarget{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217}\index{1. Álgebra e Frações@{1. Álgebra e Frações}!soma\_frac@{soma\_frac}}
+\index{soma\_frac@{soma\_frac}!1. Álgebra e Frações@{1. Álgebra e Frações}}
+\doxysubsubsection{\texorpdfstring{soma\_frac()}{soma\_frac()}}
+{\footnotesize\ttfamily \label{group__fracoes_gaf16afc345ecaa14ad6553d118ee31217} 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} soma\+\_\+frac (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a soma exata de duas frações. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Primeira fração. \\
+\hline
+{\em b} & Segunda fração. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Fração resultante de (a + b) simplificada, ou \{0, 0\} se algum denominador for zero. 
+\end{DoxyReturn}
+\Hypertarget{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408}\index{1. Álgebra e Frações@{1. Álgebra e Frações}!sub\_frac@{sub\_frac}}
+\index{sub\_frac@{sub\_frac}!1. Álgebra e Frações@{1. Álgebra e Frações}}
+\doxysubsubsection{\texorpdfstring{sub\_frac()}{sub\_frac()}}
+{\footnotesize\ttfamily \label{group__fracoes_gae3a36eaed5ad41e08049a2ec71ffe408} 
+struct \doxymbox{\hyperlink{structfraction}{fraction}} sub\+\_\+frac (\begin{DoxyParamCaption}\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{a}{, }\item[{struct \doxymbox{\hyperlink{structfraction}{fraction}}}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a subtração exata entre duas frações. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Fração 1. \\
+\hline
+{\em b} & Fração 2. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Fração resultante de (a -\/ b) simplificada, ou \{0, 0\} se algum denominador for zero. 
+\end{DoxyReturn}
