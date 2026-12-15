@@ -7,6 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>MathCore: Teoria dos Números e Combinatória</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
@@ -177,6 +178,15 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Resultado de n elevado a p. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00086">86</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>                                                                {</div>
+<div class="line"><span class="lineno">   87</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> res = 1;</div>
+<div class="line"><span class="lineno">   88</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; p; i++) {</div>
+<div class="line"><span class="lineno">   89</span>        res *= n;</div>
+<div class="line"><span class="lineno">   90</span>    }</div>
+<div class="line"><span class="lineno">   91</span>    <span class="keywordflow">return</span> res;</div>
+<div class="line"><span class="lineno">   92</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga09974c2219d3e70c628eb4a326b9619d" name="ga09974c2219d3e70c628eb4a326b9619d"></a>
@@ -208,6 +218,23 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor de n! / (n - p)!, ou 0 se p &gt; n. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00044">44</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   44</span>                                                              {</div>
+<div class="line"><span class="lineno">   45</span>    <span class="keywordflow">if</span> (p &gt; n) {</div>
+<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   47</span>    }</div>
+<div class="line"><span class="lineno">   48</span>    <span class="keywordflow">if</span> (p == 0) {</div>
+<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   50</span>    }</div>
+<div class="line"><span class="lineno">   51</span> </div>
+<div class="line"><span class="lineno">   52</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> resultado = 1;</div>
+<div class="line"><span class="lineno">   53</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; p; i++) {</div>
+<div class="line"><span class="lineno">   54</span>        resultado *= (n - i);</div>
+<div class="line"><span class="lineno">   55</span>    }</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">return</span> resultado;</div>
+<div class="line"><span class="lineno">   58</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="gab1f8101a046f16f85544553cff371e3c" name="gab1f8101a046f16f85544553cff371e3c"></a>
@@ -239,6 +266,14 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor de C(n + p - 1, p). </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00080">80</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   80</span>                                                                   {</div>
+<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">if</span> (n == 0 &amp;&amp; p &gt; 0) <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">if</span> (p == 0) <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   83</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#ga3ed7aff665120c4b1925adb2a8be19d3">combinacao_simples</a>(n + p - 1, p);                <span class="comment">// CR_{n,p} = C(n + p - 1, p)</span></div>
+<div class="line"><span class="lineno">   84</span>}</div>
+<div class="ttc" id="agroup__teoria__numeros_html_ga3ed7aff665120c4b1925adb2a8be19d3"><div class="ttname"><a href="#ga3ed7aff665120c4b1925adb2a8be19d3">combinacao_simples</a></div><div class="ttdeci">unsigned long combinacao_simples(unsigned int n, unsigned int p)</div><div class="ttdoc">Calcula o número de combinações simples C(n, p).</div><div class="ttdef"><b>Definition</b> <a href="mathcore_8c_source.html#l00060">mathcore.c:60</a></div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga3ed7aff665120c4b1925adb2a8be19d3" name="ga3ed7aff665120c4b1925adb2a8be19d3"></a>
@@ -270,6 +305,27 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coeficiente binomial C(n, p), ou 0 se p &gt; n. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00060">60</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>                                                                 {</div>
+<div class="line"><span class="lineno">   61</span>    <span class="keywordflow">if</span> (p &gt; n) {</div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   63</span>    }</div>
+<div class="line"><span class="lineno">   64</span>    <span class="keywordflow">if</span> (p == 0 || p == n) {</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   66</span>    }</div>
+<div class="line"><span class="lineno">   67</span>    <span class="comment">/* Simetria: C(n, p) == C(n, n - p), reduz a quantidade de operações */</span></div>
+<div class="line"><span class="lineno">   68</span>    <span class="keywordflow">if</span> (p &gt; n - p) {</div>
+<div class="line"><span class="lineno">   69</span>        p = n - p;</div>
+<div class="line"><span class="lineno">   70</span>    }</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> resultado = 1;</div>
+<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 1; i &lt;= p; i++) {</div>
+<div class="line"><span class="lineno">   74</span>        resultado = (resultado * (n - i + 1)) / i;</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>    <span class="keywordflow">return</span> resultado;</div>
+<div class="line"><span class="lineno">   78</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga509c2abefce0fa13a97ffc22aa877d44" name="ga509c2abefce0fa13a97ffc22aa877d44"></a>
@@ -296,6 +352,15 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Resultado de n! (retorna 1 para n &lt;= 1). </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00025">25</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>                                       {</div>
+<div class="line"><span class="lineno">   26</span>    <span class="keywordflow">if</span> (n &lt;= 1) {</div>
+<div class="line"><span class="lineno">   27</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   28</span>    }</div>
+<div class="line"><span class="lineno">   29</span>    <span class="keywordflow">return</span> n * <a class="code hl_function" href="#ga509c2abefce0fa13a97ffc22aa877d44">fatorial</a>(n-1);</div>
+<div class="line"><span class="lineno">   30</span>}</div>
+<div class="ttc" id="agroup__teoria__numeros_html_ga509c2abefce0fa13a97ffc22aa877d44"><div class="ttname"><a href="#ga509c2abefce0fa13a97ffc22aa877d44">fatorial</a></div><div class="ttdeci">unsigned long fatorial(unsigned int n)</div><div class="ttdoc">Calcula o fatorial de um número natural (n!).</div><div class="ttdef"><b>Definition</b> <a href="mathcore_8c_source.html#l00025">mathcore.c:25</a></div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga0f2482d5243c1be4d9bbe9f94c9b1d4c" name="ga0f2482d5243c1be4d9bbe9f94c9b1d4c"></a>
@@ -322,6 +387,15 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor do n-ésimo número de Fibonacci. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00116">116</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  116</span>                                        {</div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">if</span> (n &lt;= 1) {</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">return</span> n;</div>
+<div class="line"><span class="lineno">  119</span>    }</div>
+<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#ga0f2482d5243c1be4d9bbe9f94c9b1d4c">fibonacci</a>(n-1) + <a class="code hl_function" href="#ga0f2482d5243c1be4d9bbe9f94c9b1d4c">fibonacci</a>(n-2);</div>
+<div class="line"><span class="lineno">  121</span>}</div>
+<div class="ttc" id="agroup__teoria__numeros_html_ga0f2482d5243c1be4d9bbe9f94c9b1d4c"><div class="ttname"><a href="#ga0f2482d5243c1be4d9bbe9f94c9b1d4c">fibonacci</a></div><div class="ttdeci">unsigned long fibonacci(unsigned int n)</div><div class="ttdoc">Calcula o n-ésimo termo da sequência de Fibonacci.</div><div class="ttdef"><b>Definition</b> <a href="mathcore_8c_source.html#l00116">mathcore.c:116</a></div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga0a30302f4720a1282e1b5fd5dbed015a" name="ga0a30302f4720a1282e1b5fd5dbed015a"></a>
@@ -353,6 +427,19 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor não negativo correspondente ao MDC(|a|, |b|). </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00003">3</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">    3</span>                      {</div>
+<div class="line"><span class="lineno">    4</span>    <span class="keywordflow">if</span> (a&lt;0) a = -a;</div>
+<div class="line"><span class="lineno">    5</span>    <span class="keywordflow">if</span> (b&lt;0) b = -b;</div>
+<div class="line"><span class="lineno">    6</span> </div>
+<div class="line"><span class="lineno">    7</span>    <span class="keywordflow">while</span> (b != 0) {</div>
+<div class="line"><span class="lineno">    8</span>        <span class="keywordtype">int</span> resto = a % b;</div>
+<div class="line"><span class="lineno">    9</span>        a = b;</div>
+<div class="line"><span class="lineno">   10</span>        b = resto;</div>
+<div class="line"><span class="lineno">   11</span>    }</div>
+<div class="line"><span class="lineno">   12</span>    <span class="keywordflow">return</span> a;</div>
+<div class="line"><span class="lineno">   13</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="gaa3d7c552c82bafc4972a6cb1605b028e" name="gaa3d7c552c82bafc4972a6cb1605b028e"></a>
@@ -384,6 +471,18 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor do MMC(|a|, |b|), ou 0 se algum dos argumentos for zero. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00015">15</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   15</span>                      {</div>
+<div class="line"><span class="lineno">   16</span>    <span class="keywordflow">if</span> (a == 0 || b == 0) {</div>
+<div class="line"><span class="lineno">   17</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   18</span>    }</div>
+<div class="line"><span class="lineno">   19</span>    <span class="keywordflow">if</span> (a&lt;0) a = -a;</div>
+<div class="line"><span class="lineno">   20</span>    <span class="keywordflow">if</span> (b&lt;0) b = -b;</div>
+<div class="line"><span class="lineno">   21</span>    </div>
+<div class="line"><span class="lineno">   22</span>    <span class="keywordflow">return</span> (a / <a class="code hl_function" href="#ga0a30302f4720a1282e1b5fd5dbed015a">mdc</a>(a,b)) * b;</div>
+<div class="line"><span class="lineno">   23</span>}</div>
+<div class="ttc" id="agroup__teoria__numeros_html_ga0a30302f4720a1282e1b5fd5dbed015a"><div class="ttname"><a href="#ga0a30302f4720a1282e1b5fd5dbed015a">mdc</a></div><div class="ttdeci">int mdc(int a, int b)</div><div class="ttdoc">Calcula o Máximo Divisor Comum (MDC) entre dois inteiros pelo Algoritmo de Euclides.</div><div class="ttdef"><b>Definition</b> <a href="mathcore_8c_source.html#l00003">mathcore.c:3</a></div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga7b5465b9015e9452aeb913512a101c72" name="ga7b5465b9015e9452aeb913512a101c72"></a>
@@ -421,6 +520,14 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Soma S_n da PA, ou 0.0 se n == 0. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00101">101</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  101</span>                                                 {</div>
+<div class="line"><span class="lineno">  102</span>    <span class="keywordflow">if</span> (n == 0) <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  103</span>    <span class="keywordtype">float</span> an = <a class="code hl_function" href="#gae8b4acd2e5d2da1c288adb52052ac0bd">pa_termo</a>(a1, r, n);</div>
+<div class="line"><span class="lineno">  104</span>    <span class="keywordflow">return</span> ((a1 + an) * (<span class="keywordtype">float</span>)n) / 2.0;</div>
+<div class="line"><span class="lineno">  105</span>}</div>
+<div class="ttc" id="agroup__teoria__numeros_html_gae8b4acd2e5d2da1c288adb52052ac0bd"><div class="ttname"><a href="#gae8b4acd2e5d2da1c288adb52052ac0bd">pa_termo</a></div><div class="ttdeci">float pa_termo(float a1, float r, unsigned int n)</div><div class="ttdoc">Calcula o n-ésimo termo de uma Progressão Aritmética (PA).</div><div class="ttdef"><b>Definition</b> <a href="mathcore_8c_source.html#l00094">mathcore.c:94</a></div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="gae8b4acd2e5d2da1c288adb52052ac0bd" name="gae8b4acd2e5d2da1c288adb52052ac0bd"></a>
@@ -458,6 +565,14 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Valor do termo a_n, ou 0.0 se n == 0. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00094">94</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   94</span>                                                  {</div>
+<div class="line"><span class="lineno">   95</span>    <span class="keywordflow">if</span> (n == 0) {</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">   97</span>    }</div>
+<div class="line"><span class="lineno">   98</span>    <span class="keywordflow">return</span> a1 + (n -1) * r;</div>
+<div class="line"><span class="lineno">   99</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga40542c275c1ce8c93488429bb209be22" name="ga40542c275c1ce8c93488429bb209be22"></a>
@@ -495,6 +610,16 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Soma S_n da PG, ou 0.0 se n == 0. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00107">107</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  107</span>                                                 {</div>
+<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">if</span> (n == 0) <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (q == 1.0) {</div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">return</span> a1 * (float)n;</div>
+<div class="line"><span class="lineno">  112</span>    }</div>
+<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">return</span> a1 * (pow(q, (<span class="keywordtype">float</span>)n) - 1.0) / (q - 1.0);</div>
+<div class="line"><span class="lineno">  114</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ga30d47071b258cfef99f4bd7ab1caad2a" name="ga30d47071b258cfef99f4bd7ab1caad2a"></a>
@@ -521,6 +646,19 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>1 se <code class="param">n</code> for primo; 0 caso contrário. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="mathcore_8c_source.html#l00032">32</a> of file <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>                 {</div>
+<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">if</span> (n &lt;= 1) <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   34</span> </div>
+<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 2; i &lt; n; i++) {</div>
+<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">if</span> (n % i == 0) {</div>
+<div class="line"><span class="lineno">   37</span>            <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   38</span>        } </div>
+<div class="line"><span class="lineno">   39</span>    }</div>
+<div class="line"><span class="lineno">   40</span> </div>
+<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   42</span>}</div>
+</div><!-- fragment -->
 </div>
 </div>
 </div><!-- contents -->
