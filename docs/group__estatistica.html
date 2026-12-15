@@ -162,19 +162,19 @@ Funções</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Retorna</dt><dd>Média aritmética, ou 0.0 se <code class="param">v</code> for NULL ou <code class="param">n</code> == 0. </dd></dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00767">767</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  767</span>                                      {</div>
-<div class="line"><span class="lineno">  768</span>    <span class="keywordflow">if</span> (v == NULL || n == 0) {</div>
-<div class="line"><span class="lineno">  769</span>        <span class="keywordflow">return</span> 0.0;</div>
-<div class="line"><span class="lineno">  770</span>    }</div>
-<div class="line"><span class="lineno">  771</span>    <span class="keywordtype">float</span> soma = 0.0;</div>
-<div class="line"><span class="lineno">  772</span> </div>
-<div class="line"><span class="lineno">  773</span>    <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
-<div class="line"><span class="lineno">  774</span>        soma += v[i];</div>
-<div class="line"><span class="lineno">  775</span>    }</div>
-<div class="line"><span class="lineno">  776</span> </div>
-<div class="line"><span class="lineno">  777</span>    <span class="keywordflow">return</span> soma / (float)n;</div>
-<div class="line"><span class="lineno">  778</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00791">791</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  791</span>                                      {</div>
+<div class="line"><span class="lineno">  792</span>    <span class="keywordflow">if</span> (v == NULL || n == 0) {</div>
+<div class="line"><span class="lineno">  793</span>        <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  794</span>    }</div>
+<div class="line"><span class="lineno">  795</span>    <span class="keywordtype">float</span> soma = 0.0;</div>
+<div class="line"><span class="lineno">  796</span> </div>
+<div class="line"><span class="lineno">  797</span>    <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
+<div class="line"><span class="lineno">  798</span>        soma += v[i];</div>
+<div class="line"><span class="lineno">  799</span>    }</div>
+<div class="line"><span class="lineno">  800</span> </div>
+<div class="line"><span class="lineno">  801</span>    <span class="keywordflow">return</span> soma / (float)n;</div>
+<div class="line"><span class="lineno">  802</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -213,18 +213,18 @@ Funções</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Retorna</dt><dd>Média ponderada calculada. </dd></dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00814">814</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  814</span>                                                              {</div>
-<div class="line"><span class="lineno">  815</span>    <span class="keywordtype">float</span> soma = 0.0;</div>
-<div class="line"><span class="lineno">  816</span>    <span class="keywordtype">float</span> soma_p = 0.0;</div>
-<div class="line"><span class="lineno">  817</span> </div>
-<div class="line"><span class="lineno">  818</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
-<div class="line"><span class="lineno">  819</span>        soma += pesos[i];</div>
-<div class="line"><span class="lineno">  820</span>        soma_p += v[i] * pesos[i];</div>
-<div class="line"><span class="lineno">  821</span>    }</div>
-<div class="line"><span class="lineno">  822</span> </div>
-<div class="line"><span class="lineno">  823</span>    <span class="keywordflow">return</span> soma_p / soma;</div>
-<div class="line"><span class="lineno">  824</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00838">838</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  838</span>                                                              {</div>
+<div class="line"><span class="lineno">  839</span>    <span class="keywordtype">float</span> soma = 0.0;</div>
+<div class="line"><span class="lineno">  840</span>    <span class="keywordtype">float</span> soma_p = 0.0;</div>
+<div class="line"><span class="lineno">  841</span> </div>
+<div class="line"><span class="lineno">  842</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
+<div class="line"><span class="lineno">  843</span>        soma += pesos[i];</div>
+<div class="line"><span class="lineno">  844</span>        soma_p += v[i] * pesos[i];</div>
+<div class="line"><span class="lineno">  845</span>    }</div>
+<div class="line"><span class="lineno">  846</span> </div>
+<div class="line"><span class="lineno">  847</span>    <span class="keywordflow">return</span> soma_p / soma;</div>
+<div class="line"><span class="lineno">  848</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -257,41 +257,41 @@ Funções</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Retorna</dt><dd>Valor mediano do conjunto, ou 0.0 se <code class="param">v</code> for NULL ou <code class="param">n</code> == 0. </dd></dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00780">780</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  780</span>                                        {</div>
-<div class="line"><span class="lineno">  781</span>    <span class="keywordflow">if</span> (v == NULL || n == 0) {</div>
-<div class="line"><span class="lineno">  782</span>        <span class="keywordflow">return</span> 0.0;</div>
-<div class="line"><span class="lineno">  783</span>    }</div>
-<div class="line"><span class="lineno">  784</span>    </div>
-<div class="line"><span class="lineno">  785</span>    <span class="keywordtype">float</span> *temp = malloc(n * <span class="keyword">sizeof</span>(<span class="keywordtype">float</span>));</div>
-<div class="line"><span class="lineno">  786</span> </div>
-<div class="line"><span class="lineno">  787</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
-<div class="line"><span class="lineno">  788</span>        temp[i] = v[i];</div>
-<div class="line"><span class="lineno">  789</span>    }</div>
-<div class="line"><span class="lineno">  790</span> </div>
-<div class="line"><span class="lineno">  791</span><span class="comment">/* Ordenando a lista em ordem crescente */</span></div>
-<div class="line"><span class="lineno">  792</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n - 1; i++) {</div>
-<div class="line"><span class="lineno">  793</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = i + 1; j &lt; n; j++) {</div>
-<div class="line"><span class="lineno">  794</span>            <span class="keywordflow">if</span> (temp[j] &lt; temp[i]) {</div>
-<div class="line"><span class="lineno">  795</span>                <span class="keywordtype">float</span> aux = temp[i];</div>
-<div class="line"><span class="lineno">  796</span>                temp[i] = temp[j];</div>
-<div class="line"><span class="lineno">  797</span>                temp[j] = aux;</div>
-<div class="line"><span class="lineno">  798</span>            }</div>
-<div class="line"><span class="lineno">  799</span>        }</div>
-<div class="line"><span class="lineno">  800</span>    }</div>
-<div class="line"><span class="lineno">  801</span> </div>
-<div class="line"><span class="lineno">  802</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a>;</div>
-<div class="line"><span class="lineno">  803</span> </div>
-<div class="line"><span class="lineno">  804</span>    <span class="keywordflow">if</span> (n % 2 == 1) {</div>
-<div class="line"><span class="lineno">  805</span>        <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a> = temp[n / 2];</div>
-<div class="line"><span class="lineno">  806</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  807</span>        <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a> = (temp[n / 2 - 1] + temp[n / 2]) / 2.0;</div>
-<div class="line"><span class="lineno">  808</span>    }</div>
-<div class="line"><span class="lineno">  809</span> </div>
-<div class="line"><span class="lineno">  810</span>    free(temp);</div>
-<div class="line"><span class="lineno">  811</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a>;</div>
-<div class="line"><span class="lineno">  812</span>}</div>
-<div class="ttc" id="agroup__estatistica_html_gabc05fcb3bc3390233dba68be00e80079"><div class="ttname"><a href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a></div><div class="ttdeci">float mediana(float *v, unsigned int n)</div><div class="ttdoc">Calcula a mediana de um vetor de floats sem alterar o vetor original.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00780">mathcore.c:780</a></div></div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00804">804</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  804</span>                                        {</div>
+<div class="line"><span class="lineno">  805</span>    <span class="keywordflow">if</span> (v == NULL || n == 0) {</div>
+<div class="line"><span class="lineno">  806</span>        <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  807</span>    }</div>
+<div class="line"><span class="lineno">  808</span>    </div>
+<div class="line"><span class="lineno">  809</span>    <span class="keywordtype">float</span> *temp = malloc(n * <span class="keyword">sizeof</span>(<span class="keywordtype">float</span>));</div>
+<div class="line"><span class="lineno">  810</span> </div>
+<div class="line"><span class="lineno">  811</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
+<div class="line"><span class="lineno">  812</span>        temp[i] = v[i];</div>
+<div class="line"><span class="lineno">  813</span>    }</div>
+<div class="line"><span class="lineno">  814</span> </div>
+<div class="line"><span class="lineno">  815</span><span class="comment">/* Ordenando a lista em ordem crescente */</span></div>
+<div class="line"><span class="lineno">  816</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n - 1; i++) {</div>
+<div class="line"><span class="lineno">  817</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = i + 1; j &lt; n; j++) {</div>
+<div class="line"><span class="lineno">  818</span>            <span class="keywordflow">if</span> (temp[j] &lt; temp[i]) {</div>
+<div class="line"><span class="lineno">  819</span>                <span class="keywordtype">float</span> aux = temp[i];</div>
+<div class="line"><span class="lineno">  820</span>                temp[i] = temp[j];</div>
+<div class="line"><span class="lineno">  821</span>                temp[j] = aux;</div>
+<div class="line"><span class="lineno">  822</span>            }</div>
+<div class="line"><span class="lineno">  823</span>        }</div>
+<div class="line"><span class="lineno">  824</span>    }</div>
+<div class="line"><span class="lineno">  825</span> </div>
+<div class="line"><span class="lineno">  826</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a>;</div>
+<div class="line"><span class="lineno">  827</span> </div>
+<div class="line"><span class="lineno">  828</span>    <span class="keywordflow">if</span> (n % 2 == 1) {</div>
+<div class="line"><span class="lineno">  829</span>        <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a> = temp[n / 2];</div>
+<div class="line"><span class="lineno">  830</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  831</span>        <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a> = (temp[n / 2 - 1] + temp[n / 2]) / 2.0;</div>
+<div class="line"><span class="lineno">  832</span>    }</div>
+<div class="line"><span class="lineno">  833</span> </div>
+<div class="line"><span class="lineno">  834</span>    free(temp);</div>
+<div class="line"><span class="lineno">  835</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a>;</div>
+<div class="line"><span class="lineno">  836</span>}</div>
+<div class="ttc" id="agroup__estatistica_html_gabc05fcb3bc3390233dba68be00e80079"><div class="ttname"><a href="#gabc05fcb3bc3390233dba68be00e80079">mediana</a></div><div class="ttdeci">float mediana(float *v, unsigned int n)</div><div class="ttdoc">Calcula a mediana de um vetor de floats sem alterar o vetor original.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00804">mathcore.c:804</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -324,27 +324,27 @@ Funções</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Retorna</dt><dd>Elemento mais frequente em <code class="param">v</code>, ou 0.0 se <code class="param">v</code> for NULL. </dd></dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00826">826</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  826</span>                                     {</div>
-<div class="line"><span class="lineno">  827</span>    <span class="keywordflow">if</span> (v == NULL) <span class="keywordflow">return</span> 0.0;</div>
-<div class="line"><span class="lineno">  828</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a> = v[0];</div>
-<div class="line"><span class="lineno">  829</span>    <span class="keywordtype">int</span> cont = 0;</div>
-<div class="line"><span class="lineno">  830</span> </div>
-<div class="line"><span class="lineno">  831</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
-<div class="line"><span class="lineno">  832</span>        <span class="keywordtype">int</span> cont2 = 0;</div>
-<div class="line"><span class="lineno">  833</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; n; j++) {</div>
-<div class="line"><span class="lineno">  834</span>            <span class="keywordflow">if</span> (v[j] == v[i]) {</div>
-<div class="line"><span class="lineno">  835</span>                cont2++;</div>
-<div class="line"><span class="lineno">  836</span>            }</div>
-<div class="line"><span class="lineno">  837</span>        }</div>
-<div class="line"><span class="lineno">  838</span>        <span class="keywordflow">if</span> (cont2 &gt; cont) {</div>
-<div class="line"><span class="lineno">  839</span>            cont = cont2;</div>
-<div class="line"><span class="lineno">  840</span>            <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a> = v[i];</div>
-<div class="line"><span class="lineno">  841</span>        }</div>
-<div class="line"><span class="lineno">  842</span>    }</div>
-<div class="line"><span class="lineno">  843</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a>;</div>
-<div class="line"><span class="lineno">  844</span>}</div>
-<div class="ttc" id="agroup__estatistica_html_gac04288d191bc61fdf48bdc1abe89596c"><div class="ttname"><a href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a></div><div class="ttdeci">float moda(float *v, unsigned int n)</div><div class="ttdoc">Determina a moda (valor de maior frequência absoluta) de um vetor de floats.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00826">mathcore.c:826</a></div></div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00850">850</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  850</span>                                     {</div>
+<div class="line"><span class="lineno">  851</span>    <span class="keywordflow">if</span> (v == NULL) <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  852</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a> = v[0];</div>
+<div class="line"><span class="lineno">  853</span>    <span class="keywordtype">int</span> cont = 0;</div>
+<div class="line"><span class="lineno">  854</span> </div>
+<div class="line"><span class="lineno">  855</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; n; i++) {</div>
+<div class="line"><span class="lineno">  856</span>        <span class="keywordtype">int</span> cont2 = 0;</div>
+<div class="line"><span class="lineno">  857</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; n; j++) {</div>
+<div class="line"><span class="lineno">  858</span>            <span class="keywordflow">if</span> (v[j] == v[i]) {</div>
+<div class="line"><span class="lineno">  859</span>                cont2++;</div>
+<div class="line"><span class="lineno">  860</span>            }</div>
+<div class="line"><span class="lineno">  861</span>        }</div>
+<div class="line"><span class="lineno">  862</span>        <span class="keywordflow">if</span> (cont2 &gt; cont) {</div>
+<div class="line"><span class="lineno">  863</span>            cont = cont2;</div>
+<div class="line"><span class="lineno">  864</span>            <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a> = v[i];</div>
+<div class="line"><span class="lineno">  865</span>        }</div>
+<div class="line"><span class="lineno">  866</span>    }</div>
+<div class="line"><span class="lineno">  867</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a>;</div>
+<div class="line"><span class="lineno">  868</span>}</div>
+<div class="ttc" id="agroup__estatistica_html_gac04288d191bc61fdf48bdc1abe89596c"><div class="ttname"><a href="#gac04288d191bc61fdf48bdc1abe89596c">moda</a></div><div class="ttdeci">float moda(float *v, unsigned int n)</div><div class="ttdoc">Determina a moda (valor de maior frequência absoluta) de um vetor de floats.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00850">mathcore.c:850</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -184,15 +184,15 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00660">660</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  660</span>                                                               {</div>
-<div class="line"><span class="lineno">  661</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  662</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; argc; i++) {</div>
-<div class="line"><span class="lineno">  663</span>        <a class="code hl_function" href="#ga186da718a068e05b26a093aa2276ddb9">list_insert_final</a>(l, <a class="code hl_function" href="#gab2b640b67d219096f8a99bb52654e257">new_element</a>(atoi(argv[i])));</div>
-<div class="line"><span class="lineno">  664</span>    }</div>
-<div class="line"><span class="lineno">  665</span>}</div>
-<div class="ttc" id="agroup__estrutura__dados_html_ga186da718a068e05b26a093aa2276ddb9"><div class="ttname"><a href="#ga186da718a068e05b26a093aa2276ddb9">list_insert_final</a></div><div class="ttdeci">void list_insert_final(struct lista *l, struct element *elemento)</div><div class="ttdoc">Insere um nó já alocado no final da lista encadeada.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00637">mathcore.c:637</a></div></div>
-<div class="ttc" id="agroup__estrutura__dados_html_gab2b640b67d219096f8a99bb52654e257"><div class="ttname"><a href="#gab2b640b67d219096f8a99bb52654e257">new_element</a></div><div class="ttdeci">struct element * new_element(int value)</div><div class="ttdoc">Aloca na memória um novo nó inicializado com o inteiro informado.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00624">mathcore.c:624</a></div></div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00684">684</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  684</span>                                                               {</div>
+<div class="line"><span class="lineno">  685</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  686</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; argc; i++) {</div>
+<div class="line"><span class="lineno">  687</span>        <a class="code hl_function" href="#ga186da718a068e05b26a093aa2276ddb9">list_insert_final</a>(l, <a class="code hl_function" href="#gab2b640b67d219096f8a99bb52654e257">new_element</a>(atoi(argv[i])));</div>
+<div class="line"><span class="lineno">  688</span>    }</div>
+<div class="line"><span class="lineno">  689</span>}</div>
+<div class="ttc" id="agroup__estrutura__dados_html_ga186da718a068e05b26a093aa2276ddb9"><div class="ttname"><a href="#ga186da718a068e05b26a093aa2276ddb9">list_insert_final</a></div><div class="ttdeci">void list_insert_final(struct lista *l, struct element *elemento)</div><div class="ttdoc">Insere um nó já alocado no final da lista encadeada.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00661">mathcore.c:661</a></div></div>
+<div class="ttc" id="agroup__estrutura__dados_html_gab2b640b67d219096f8a99bb52654e257"><div class="ttname"><a href="#gab2b640b67d219096f8a99bb52654e257">new_element</a></div><div class="ttdeci">struct element * new_element(int value)</div><div class="ttdoc">Aloca na memória um novo nó inicializado com o inteiro informado.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00648">mathcore.c:648</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -219,18 +219,18 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00755">755</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  755</span>                                {</div>
-<div class="line"><span class="lineno">  756</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  757</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a>*temp;</div>
-<div class="line"><span class="lineno">  758</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  759</span>        temp = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  760</span>        free(atual);</div>
-<div class="line"><span class="lineno">  761</span>        atual = temp;</div>
-<div class="line"><span class="lineno">  762</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  763</span>    }</div>
-<div class="line"><span class="lineno">  764</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = NULL;</div>
-<div class="line"><span class="lineno">  765</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00779">779</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  779</span>                                {</div>
+<div class="line"><span class="lineno">  780</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  781</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a>*temp;</div>
+<div class="line"><span class="lineno">  782</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  783</span>        temp = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  784</span>        free(atual);</div>
+<div class="line"><span class="lineno">  785</span>        atual = temp;</div>
+<div class="line"><span class="lineno">  786</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  787</span>    }</div>
+<div class="line"><span class="lineno">  788</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = NULL;</div>
+<div class="line"><span class="lineno">  789</span>}</div>
 <div class="ttc" id="astructelement_html"><div class="ttname"><a href="structelement.html">element</a></div><div class="ttdoc">Nó de uma lista simplesmente encadeada contendo um valor inteiro.</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00505">mathcoredoxy.h:505</a></div></div>
 <div class="ttc" id="astructelement_html_aaafe0042496c2573c14b8f5c6be41edb"><div class="ttname"><a href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">element::next</a></div><div class="ttdeci">struct element * next</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00507">mathcoredoxy.h:507</a></div></div>
 <div class="ttc" id="astructlista_html_a2c03cf2ab402b9003bfafb4d73378468"><div class="ttname"><a href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">lista::first</a></div><div class="ttdeci">struct element * first</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00515">mathcoredoxy.h:515</a></div></div>
@@ -266,12 +266,12 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00654">654</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  654</span>                                                                   {</div>
-<div class="line"><span class="lineno">  655</span>    elemento-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  656</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = elemento;</div>
-<div class="line"><span class="lineno">  657</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>++;</div>
-<div class="line"><span class="lineno">  658</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00678">678</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  678</span>                                                                   {</div>
+<div class="line"><span class="lineno">  679</span>    elemento-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  680</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = elemento;</div>
+<div class="line"><span class="lineno">  681</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>++;</div>
+<div class="line"><span class="lineno">  682</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -303,22 +303,22 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00637">637</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  637</span>                                                                  {</div>
-<div class="line"><span class="lineno">  638</span>    elemento-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
-<div class="line"><span class="lineno">  639</span>    <span class="keywordflow">if</span> (l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
-<div class="line"><span class="lineno">  640</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = elemento;    <span class="comment">//se a lista estiver vazia, o elemento entra no primeiro lugar da lista</span></div>
-<div class="line"><span class="lineno">  641</span> </div>
-<div class="line"><span class="lineno">  642</span>    } <span class="keywordflow">else</span> {       <span class="comment">//se a lista estiver com algum elemento, percorro a lista até o final e coloco no campo next do último elemento da lista</span></div>
-<div class="line"><span class="lineno">  643</span> </div>
-<div class="line"><span class="lineno">  644</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  645</span>        <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> != NULL) {</div>
-<div class="line"><span class="lineno">  646</span>            atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  647</span>        }</div>
-<div class="line"><span class="lineno">  648</span>        atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = elemento;</div>
-<div class="line"><span class="lineno">  649</span>    }</div>
-<div class="line"><span class="lineno">  650</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>++;</div>
-<div class="line"><span class="lineno">  651</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00661">661</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  661</span>                                                                  {</div>
+<div class="line"><span class="lineno">  662</span>    elemento-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
+<div class="line"><span class="lineno">  663</span>    <span class="keywordflow">if</span> (l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
+<div class="line"><span class="lineno">  664</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = elemento;    <span class="comment">//se a lista estiver vazia, o elemento entra no primeiro lugar da lista</span></div>
+<div class="line"><span class="lineno">  665</span> </div>
+<div class="line"><span class="lineno">  666</span>    } <span class="keywordflow">else</span> {       <span class="comment">//se a lista estiver com algum elemento, percorro a lista até o final e coloco no campo next do último elemento da lista</span></div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  669</span>        <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> != NULL) {</div>
+<div class="line"><span class="lineno">  670</span>            atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  671</span>        }</div>
+<div class="line"><span class="lineno">  672</span>        atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = elemento;</div>
+<div class="line"><span class="lineno">  673</span>    }</div>
+<div class="line"><span class="lineno">  674</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>++;</div>
+<div class="line"><span class="lineno">  675</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -345,15 +345,15 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00614">614</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  614</span>                                 {</div>
-<div class="line"><span class="lineno">  615</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  616</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  617</span>        printf(<span class="stringliteral">&quot;%d -&gt; &quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  618</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  619</span>    }</div>
-<div class="line"><span class="lineno">  620</span>    printf(<span class="stringliteral">&quot;NULL\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  621</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00638">638</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  638</span>                                 {</div>
+<div class="line"><span class="lineno">  639</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  640</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  641</span>        printf(<span class="stringliteral">&quot;%d -&gt; &quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  642</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  643</span>    }</div>
+<div class="line"><span class="lineno">  644</span>    printf(<span class="stringliteral">&quot;NULL\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  645</span>}</div>
 <div class="ttc" id="astructelement_html_afbf462b4f04e5a70b04e2170d5fb16b7"><div class="ttname"><a href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">element::value</a></div><div class="ttdeci">int value</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00506">mathcoredoxy.h:506</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -382,18 +382,18 @@ Funções</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o novo <code>struct</code> element, ou NULL se falhar a alocação. </dd></dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00624">624</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  624</span>                                       {</div>
-<div class="line"><span class="lineno">  625</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *novo = malloc(<span class="keyword">sizeof</span>(<span class="keyword">struct</span> <a class="code hl_struct" href="structelement.html">element</a>));</div>
-<div class="line"><span class="lineno">  626</span>    <span class="keywordflow">if</span> (novo == NULL) <span class="keywordflow">return</span> NULL;</div>
-<div class="line"><span class="lineno">  627</span>    novo-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> = <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>;</div>
-<div class="line"><span class="lineno">  628</span>    novo-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
-<div class="line"><span class="lineno">  629</span>    <span class="comment">/*</span></div>
-<div class="line"><span class="lineno">  630</span><span class="comment">     Resultado na memória:</span></div>
-<div class="line"><span class="lineno">  631</span><span class="comment">     EX: novo -&gt; [ value: 15 | next: NULL ]</span></div>
-<div class="line"><span class="lineno">  632</span><span class="comment">     */</span></div>
-<div class="line"><span class="lineno">  633</span>     <span class="keywordflow">return</span> novo;</div>
-<div class="line"><span class="lineno">  634</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00648">648</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  648</span>                                       {</div>
+<div class="line"><span class="lineno">  649</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *novo = malloc(<span class="keyword">sizeof</span>(<span class="keyword">struct</span> <a class="code hl_struct" href="structelement.html">element</a>));</div>
+<div class="line"><span class="lineno">  650</span>    <span class="keywordflow">if</span> (novo == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><span class="lineno">  651</span>    novo-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> = <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>;</div>
+<div class="line"><span class="lineno">  652</span>    novo-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
+<div class="line"><span class="lineno">  653</span>    <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  654</span><span class="comment">     Resultado na memória:</span></div>
+<div class="line"><span class="lineno">  655</span><span class="comment">     EX: novo -&gt; [ value: 15 | next: NULL ]</span></div>
+<div class="line"><span class="lineno">  656</span><span class="comment">     */</span></div>
+<div class="line"><span class="lineno">  657</span>     <span class="keywordflow">return</span> novo;</div>
+<div class="line"><span class="lineno">  658</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -425,36 +425,36 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00725">725</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  725</span>                                                    {</div>
-<div class="line"><span class="lineno">  726</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL || index &lt; 1 || index &gt; l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>) {</div>
-<div class="line"><span class="lineno">  727</span>        printf(<span class="stringliteral">&quot;Impossível remover\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  728</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  729</span>    }</div>
-<div class="line"><span class="lineno">  730</span> </div>
-<div class="line"><span class="lineno">  731</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  732</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
-<div class="line"><span class="lineno">  733</span>    <span class="keywordtype">int</span> i = 1;</div>
-<div class="line"><span class="lineno">  734</span> </div>
-<div class="line"><span class="lineno">  735</span>    <span class="keywordflow">if</span> (index == 1) {</div>
-<div class="line"><span class="lineno">  736</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  737</span>        printf(<span class="stringliteral">&quot;Removido posição %d: %d\n&quot;</span>, index, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  738</span>        free(atual);</div>
-<div class="line"><span class="lineno">  739</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  740</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  741</span>    }</div>
-<div class="line"><span class="lineno">  742</span> </div>
-<div class="line"><span class="lineno">  743</span>    <span class="keywordflow">while</span> (i &lt; index) {</div>
-<div class="line"><span class="lineno">  744</span>        anterior = atual;</div>
-<div class="line"><span class="lineno">  745</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  746</span>        i++;</div>
-<div class="line"><span class="lineno">  747</span>    }</div>
-<div class="line"><span class="lineno">  748</span> </div>
-<div class="line"><span class="lineno">  749</span>    anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  750</span>    printf(<span class="stringliteral">&quot;Removido posição %d: %d\n&quot;</span>, index, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  751</span>    free(atual);</div>
-<div class="line"><span class="lineno">  752</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  753</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00749">749</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  749</span>                                                    {</div>
+<div class="line"><span class="lineno">  750</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL || index &lt; 1 || index &gt; l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>) {</div>
+<div class="line"><span class="lineno">  751</span>        printf(<span class="stringliteral">&quot;Impossível remover\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  752</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  753</span>    }</div>
+<div class="line"><span class="lineno">  754</span> </div>
+<div class="line"><span class="lineno">  755</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  756</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
+<div class="line"><span class="lineno">  757</span>    <span class="keywordtype">int</span> i = 1;</div>
+<div class="line"><span class="lineno">  758</span> </div>
+<div class="line"><span class="lineno">  759</span>    <span class="keywordflow">if</span> (index == 1) {</div>
+<div class="line"><span class="lineno">  760</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  761</span>        printf(<span class="stringliteral">&quot;Removido posição %d: %d\n&quot;</span>, index, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  762</span>        free(atual);</div>
+<div class="line"><span class="lineno">  763</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  764</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  765</span>    }</div>
+<div class="line"><span class="lineno">  766</span> </div>
+<div class="line"><span class="lineno">  767</span>    <span class="keywordflow">while</span> (i &lt; index) {</div>
+<div class="line"><span class="lineno">  768</span>        anterior = atual;</div>
+<div class="line"><span class="lineno">  769</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  770</span>        i++;</div>
+<div class="line"><span class="lineno">  771</span>    }</div>
+<div class="line"><span class="lineno">  772</span> </div>
+<div class="line"><span class="lineno">  773</span>    anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  774</span>    printf(<span class="stringliteral">&quot;Removido posição %d: %d\n&quot;</span>, index, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  775</span>    free(atual);</div>
+<div class="line"><span class="lineno">  776</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  777</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -486,38 +486,38 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00693">693</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  693</span>                                                 {</div>
-<div class="line"><span class="lineno">  694</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
-<div class="line"><span class="lineno">  695</span>        printf(<span class="stringliteral">&quot;Lista vazia\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  696</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  697</span>    }</div>
-<div class="line"><span class="lineno">  698</span> </div>
-<div class="line"><span class="lineno">  699</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  700</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
-<div class="line"><span class="lineno">  701</span> </div>
-<div class="line"><span class="lineno">  702</span>    <span class="keywordflow">if</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> == <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>) {</div>
-<div class="line"><span class="lineno">  703</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  704</span>        printf(<span class="stringliteral">&quot;Removido: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  705</span>        free(atual);</div>
-<div class="line"><span class="lineno">  706</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  707</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  708</span>    }</div>
-<div class="line"><span class="lineno">  709</span> </div>
-<div class="line"><span class="lineno">  710</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  711</span>        <span class="keywordflow">if</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> == <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>) {</div>
-<div class="line"><span class="lineno">  712</span>            anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  713</span>            printf(<span class="stringliteral">&quot;Removido: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  714</span>            free(atual);</div>
-<div class="line"><span class="lineno">  715</span>            l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  716</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  717</span>        }</div>
-<div class="line"><span class="lineno">  718</span>        anterior = atual;</div>
-<div class="line"><span class="lineno">  719</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  720</span>    }</div>
-<div class="line"><span class="lineno">  721</span> </div>
-<div class="line"><span class="lineno">  722</span>    printf(<span class="stringliteral">&quot;Não encontrado\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  723</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00717">717</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  717</span>                                                 {</div>
+<div class="line"><span class="lineno">  718</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
+<div class="line"><span class="lineno">  719</span>        printf(<span class="stringliteral">&quot;Lista vazia\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  720</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  721</span>    }</div>
+<div class="line"><span class="lineno">  722</span> </div>
+<div class="line"><span class="lineno">  723</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  724</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
+<div class="line"><span class="lineno">  725</span> </div>
+<div class="line"><span class="lineno">  726</span>    <span class="keywordflow">if</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> == <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>) {</div>
+<div class="line"><span class="lineno">  727</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  728</span>        printf(<span class="stringliteral">&quot;Removido: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  729</span>        free(atual);</div>
+<div class="line"><span class="lineno">  730</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  731</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  732</span>    }</div>
+<div class="line"><span class="lineno">  733</span> </div>
+<div class="line"><span class="lineno">  734</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  735</span>        <span class="keywordflow">if</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a> == <a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>) {</div>
+<div class="line"><span class="lineno">  736</span>            anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  737</span>            printf(<span class="stringliteral">&quot;Removido: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  738</span>            free(atual);</div>
+<div class="line"><span class="lineno">  739</span>            l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  740</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  741</span>        }</div>
+<div class="line"><span class="lineno">  742</span>        anterior = atual;</div>
+<div class="line"><span class="lineno">  743</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  744</span>    }</div>
+<div class="line"><span class="lineno">  745</span> </div>
+<div class="line"><span class="lineno">  746</span>    printf(<span class="stringliteral">&quot;Não encontrado\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  747</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -544,32 +544,32 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00667">667</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  667</span>                                   {</div>
-<div class="line"><span class="lineno">  668</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
-<div class="line"><span class="lineno">  669</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  670</span>    }</div>
-<div class="line"><span class="lineno">  671</span> </div>
-<div class="line"><span class="lineno">  672</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
-<div class="line"><span class="lineno">  673</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
-<div class="line"><span class="lineno">  674</span> </div>
-<div class="line"><span class="lineno">  675</span>    <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> != NULL) {</div>
-<div class="line"><span class="lineno">  676</span>        anterior = atual;</div>
-<div class="line"><span class="lineno">  677</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
-<div class="line"><span class="lineno">  678</span>    }</div>
-<div class="line"><span class="lineno">  679</span> </div>
-<div class="line"><span class="lineno">  680</span>    printf(<span class="stringliteral">&quot;Removido no final: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
-<div class="line"><span class="lineno">  681</span> </div>
-<div class="line"><span class="lineno">  682</span>    <span class="keywordflow">if</span> (anterior == NULL) {</div>
-<div class="line"><span class="lineno">  683</span>        <span class="comment">/* A lista tinha apenas 1 elemento */</span></div>
-<div class="line"><span class="lineno">  684</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = NULL;</div>
-<div class="line"><span class="lineno">  685</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  686</span>        anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
-<div class="line"><span class="lineno">  687</span>    }</div>
-<div class="line"><span class="lineno">  688</span> </div>
-<div class="line"><span class="lineno">  689</span>    free(atual);</div>
-<div class="line"><span class="lineno">  690</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
-<div class="line"><span class="lineno">  691</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00691">691</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  691</span>                                   {</div>
+<div class="line"><span class="lineno">  692</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> == NULL) {</div>
+<div class="line"><span class="lineno">  693</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  694</span>    }</div>
+<div class="line"><span class="lineno">  695</span> </div>
+<div class="line"><span class="lineno">  696</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *atual = l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a>;</div>
+<div class="line"><span class="lineno">  697</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement.html">element</a> *anterior = NULL;</div>
+<div class="line"><span class="lineno">  698</span> </div>
+<div class="line"><span class="lineno">  699</span>    <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> != NULL) {</div>
+<div class="line"><span class="lineno">  700</span>        anterior = atual;</div>
+<div class="line"><span class="lineno">  701</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a>;</div>
+<div class="line"><span class="lineno">  702</span>    }</div>
+<div class="line"><span class="lineno">  703</span> </div>
+<div class="line"><span class="lineno">  704</span>    printf(<span class="stringliteral">&quot;Removido no final: %d\n&quot;</span>, atual-&gt;<a class="code hl_variable" href="structelement.html#afbf462b4f04e5a70b04e2170d5fb16b7">value</a>);</div>
+<div class="line"><span class="lineno">  705</span> </div>
+<div class="line"><span class="lineno">  706</span>    <span class="keywordflow">if</span> (anterior == NULL) {</div>
+<div class="line"><span class="lineno">  707</span>        <span class="comment">/* A lista tinha apenas 1 elemento */</span></div>
+<div class="line"><span class="lineno">  708</span>        l-&gt;<a class="code hl_variable" href="structlista.html#a2c03cf2ab402b9003bfafb4d73378468">first</a> = NULL;</div>
+<div class="line"><span class="lineno">  709</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  710</span>        anterior-&gt;<a class="code hl_variable" href="structelement.html#aaafe0042496c2573c14b8f5c6be41edb">next</a> = NULL;</div>
+<div class="line"><span class="lineno">  711</span>    }</div>
+<div class="line"><span class="lineno">  712</span> </div>
+<div class="line"><span class="lineno">  713</span>    free(atual);</div>
+<div class="line"><span class="lineno">  714</span>    l-&gt;<a class="code hl_variable" href="structlista.html#a9a4115ded912d57099f6ecca7714bcc6">n</a>--;</div>
+<div class="line"><span class="lineno">  715</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>

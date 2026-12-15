@@ -480,8 +480,10 @@ void matrix_print_frac(struct matrix_fraction *m) {
 }
 
 void matrix_frac_escalonar(struct matrix_fraction *m) {
+    // Verifica se o ponteiro da matriz é nulo para evitar falha de segmentação (SegFault)
     if (m == NULL) return;
 
+    // Define o número máximo de pivôs na diagonal principal: min(linhas, colunas)
     unsigned int limite;
     if (m->l < m->c) {
         limite = m->l;
@@ -489,52 +491,74 @@ void matrix_frac_escalonar(struct matrix_fraction *m) {
         limite = m->c;
     }
 
-    for(unsigned int k = 0; k < limite; k++) {
-        // Se o pivô atual for zero, procura uma linha abaixo pra fazer a troca
+    // Percorre cada posição da diagonal principal onde deve existir um pivô
+    for (unsigned int k = 0; k < limite; k++) {
+
+        //Verifica se o pivô atual m[k][k] é zero (numerador == 0)
+        // A indexação linear (k * m->c + k) acessa a linha k, coluna k na memória contígua
         if (m->v[k * m->c + k].num == 0) {
+            // Guarda o índice da linha candidata para troca (inicialmente a própria linha k)
             unsigned int troca = k;
 
+            // Procura, nas linhas abaixo de k, a primeira que tenha elemento não nulo na coluna k
             for (unsigned int i = k + 1; i < m->l; i++) {
                 if (m->v[i * m->c + k].num != 0) {
-                    troca = i;
-                    break;
+                    troca = i; // Registra a linha encontrada
+                    break;     // Interrompe a busca assim que acha o primeiro pivô válido
                 }
             }
 
+            // Se nenhuma linha abaixo tinha elemento diferente de zero na coluna k,
+            // toda a coluna abaixo da diagonal já é nula; avança para o próximo pivô
             if (troca == k) {
                 continue;
             }
 
+            // Troca todos os elementos da linha k com os da linha 'troca', coluna por coluna
             for (unsigned int j = 0; j < m->c; j++) {
-                struct fraction temp = m->v[k * m->c + j];
-                m->v[k * m->c + j] = m->v[troca * m->c + j];
-                m->v[troca * m->c + j] = temp;
+                struct fraction temp = m->v[k * m->c + j];               // Salva fração da linha k
+                m->v[k * m->c + j] = m->v[troca * m->c + j];             // Copia fração de 'troca' para k
+                m->v[troca * m->c + j] = temp;                           // Restaura fração salva em 'troca'
             }
         }
-        // Normaliza a linha do pivô dividindo cada elemento pelo pivô
+
+        //Transforma o pivô m[k][k] em 1/1
+        // Armazena o valor atual do pivô antes que a própria célula m[k][k] seja sobrescrita no loop
         struct fraction pivo = m->v[k * m->c + k];
+
+        // Percorre a linha k a partir da coluna k (colunas anteriores já estão zeradas)
         for (unsigned int j = k; j < m->c; j++) {
+            // Divide o elemento atual pelo pivô para escalonar a linha
             struct fraction divid = div_frac(m->v[k * m->c + j], pivo);
+            // Garante que a fração resultante fique na forma irredutível
             m->v[k * m->c + j] = simp_fraction(divid);
         }
 
-        // Zerando os elementos abaixo do pivô na coluna k
-        for(unsigned int i = 0; i < m->l; i++) {
+        //zera todos os elementos acima e abaixo do pivô na coluna k
+        for (unsigned int i = 0; i < m->l; i++) {
 
-            if(i == k) {
+            // Pula a própria linha do pivô para não zerar o 1/1 recém-calculado
+            if (i == k) {
                 continue;
             }
+
+            // Captura o fator multiplicativo m[i][k] que precisa ser zerado na linha i
             struct fraction fat = m->v[i * m->c + k];
 
+            // Se o elemento na coluna k já for zero, a linha i não precisa ser alterada
             if (fat.num == 0) {
                 continue;
             }
 
-            for(unsigned int j = k; j < m->c; j++) {
+            // Aplica a operação elementar: Linha[i] = Linha[i] - (fator * Linha[k])
+            // Começa em j = k porque as colunas anteriores a k na linha do pivô são zero
+            for (unsigned int j = k; j < m->c; j++) {
+                // Multiplica o fator pelo elemento correspondente da linha do pivô
                 struct fraction produto = mult_frac(fat, m->v[k * m->c + j]);
+                // Subtrai o produto do elemento atual da linha i (sub_frac já retorna simplificado)
                 struct fraction resultado = sub_frac(m->v[i * m->c + j], produto);
+                // Atualiza a célula m[i][j] com a nova fração exata
                 m->v[i * m->c + j] = resultado;
-
             }
         }
     }

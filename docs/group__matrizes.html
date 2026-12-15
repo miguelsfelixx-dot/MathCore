@@ -210,28 +210,28 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00551">551</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  551</span>                                                                         {</div>
-<div class="line"><span class="lineno">  552</span>    <span class="keywordflow">if</span> (l == NULL || m == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  553</span> </div>
-<div class="line"><span class="lineno">  554</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *novo = malloc(<span class="keyword">sizeof</span>(<span class="keyword">struct</span> <a class="code hl_struct" href="structelement__matrix.html">element_matrix</a>));</div>
-<div class="line"><span class="lineno">  555</span>    <span class="keywordflow">if</span> (novo == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  556</span> </div>
-<div class="line"><span class="lineno">  557</span>    novo-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a> = m;</div>
-<div class="line"><span class="lineno">  558</span>    novo-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> = NULL;</div>
-<div class="line"><span class="lineno">  559</span> </div>
-<div class="line"><span class="lineno">  560</span>    <span class="keywordflow">if</span> (l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> == NULL) {</div>
-<div class="line"><span class="lineno">  561</span>        l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> = novo;</div>
-<div class="line"><span class="lineno">  562</span>    } <span class="keywordflow">else</span> { </div>
-<div class="line"><span class="lineno">  563</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
-<div class="line"><span class="lineno">  564</span>        <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> != NULL) {</div>
-<div class="line"><span class="lineno">  565</span>            atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
-<div class="line"><span class="lineno">  566</span>        }</div>
-<div class="line"><span class="lineno">  567</span>        atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> = novo;</div>
-<div class="line"><span class="lineno">  568</span>    }</div>
-<div class="line"><span class="lineno">  569</span> </div>
-<div class="line"><span class="lineno">  570</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a>++;</div>
-<div class="line"><span class="lineno">  571</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00575">575</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  575</span>                                                                         {</div>
+<div class="line"><span class="lineno">  576</span>    <span class="keywordflow">if</span> (l == NULL || m == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  577</span> </div>
+<div class="line"><span class="lineno">  578</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *novo = malloc(<span class="keyword">sizeof</span>(<span class="keyword">struct</span> <a class="code hl_struct" href="structelement__matrix.html">element_matrix</a>));</div>
+<div class="line"><span class="lineno">  579</span>    <span class="keywordflow">if</span> (novo == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>    novo-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a> = m;</div>
+<div class="line"><span class="lineno">  582</span>    novo-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> = NULL;</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>    <span class="keywordflow">if</span> (l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> == NULL) {</div>
+<div class="line"><span class="lineno">  585</span>        l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> = novo;</div>
+<div class="line"><span class="lineno">  586</span>    } <span class="keywordflow">else</span> { </div>
+<div class="line"><span class="lineno">  587</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
+<div class="line"><span class="lineno">  588</span>        <span class="keywordflow">while</span> (atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> != NULL) {</div>
+<div class="line"><span class="lineno">  589</span>            atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
+<div class="line"><span class="lineno">  590</span>        }</div>
+<div class="line"><span class="lineno">  591</span>        atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a> = novo;</div>
+<div class="line"><span class="lineno">  592</span>    }</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a>++;</div>
+<div class="line"><span class="lineno">  595</span>}</div>
 <div class="ttc" id="astructelement__matrix_html"><div class="ttname"><a href="structelement__matrix.html">element_matrix</a></div><div class="ttdoc">Nó de uma lista simplesmente encadeada que referencia uma matriz de frações.</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00206">mathcoredoxy.h:206</a></div></div>
 <div class="ttc" id="astructelement__matrix_html_a0f0e93e94e52ca68ceed95067cfa582b"><div class="ttname"><a href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">element_matrix::next</a></div><div class="ttdeci">struct element_matrix * next</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00208">mathcoredoxy.h:208</a></div></div>
 <div class="ttc" id="astructelement__matrix_html_afe708ff9b1d9aacc8e126b5b905c2de2"><div class="ttname"><a href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">element_matrix::matriz</a></div><div class="ttdeci">struct matrix_fraction * matriz</div><div class="ttdef"><b>Definição</b> <a href="mathcoredoxy_8h_source.html#l00207">mathcoredoxy.h:207</a></div></div>
@@ -263,16 +263,16 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00573">573</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  573</span>                                                    {</div>
-<div class="line"><span class="lineno">  574</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  575</span> </div>
-<div class="line"><span class="lineno">  576</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
-<div class="line"><span class="lineno">  577</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  578</span>        <a class="code hl_function" href="#ga2b2a8f72bc5d10b193c40ab66e34e212">matrix_frac_escalonar</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
-<div class="line"><span class="lineno">  579</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
-<div class="line"><span class="lineno">  580</span>    }</div>
-<div class="line"><span class="lineno">  581</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00597">597</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  597</span>                                                    {</div>
+<div class="line"><span class="lineno">  598</span>    <span class="keywordflow">if</span> (l == NULL || l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
+<div class="line"><span class="lineno">  601</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  602</span>        <a class="code hl_function" href="#ga2b2a8f72bc5d10b193c40ab66e34e212">matrix_frac_escalonar</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
+<div class="line"><span class="lineno">  603</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
+<div class="line"><span class="lineno">  604</span>    }</div>
+<div class="line"><span class="lineno">  605</span>}</div>
 <div class="ttc" id="agroup__matrizes_html_ga2b2a8f72bc5d10b193c40ab66e34e212"><div class="ttname"><a href="#ga2b2a8f72bc5d10b193c40ab66e34e212">matrix_frac_escalonar</a></div><div class="ttdeci">void matrix_frac_escalonar(struct matrix_fraction *m)</div><div class="ttdoc">Escalona uma matriz de frações para a forma escalonada reduzida por linhas.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00482">mathcore.c:482</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -301,22 +301,22 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00597">597</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  597</span>                                               {</div>
-<div class="line"><span class="lineno">  598</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  599</span> </div>
-<div class="line"><span class="lineno">  600</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
-<div class="line"><span class="lineno">  601</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  602</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *temp = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
-<div class="line"><span class="lineno">  603</span>        <a class="code hl_function" href="#gac7145dde0d553cdc86e8dcec98e2cdd5">matrix_frac_free</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
-<div class="line"><span class="lineno">  604</span>        free(atual);</div>
-<div class="line"><span class="lineno">  605</span>        atual = temp;</div>
-<div class="line"><span class="lineno">  606</span>    }</div>
-<div class="line"><span class="lineno">  607</span> </div>
-<div class="line"><span class="lineno">  608</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> = NULL;</div>
-<div class="line"><span class="lineno">  609</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a> = 0;</div>
-<div class="line"><span class="lineno">  610</span>}</div>
-<div class="ttc" id="agroup__matrizes_html_gac7145dde0d553cdc86e8dcec98e2cdd5"><div class="ttname"><a href="#gac7145dde0d553cdc86e8dcec98e2cdd5">matrix_frac_free</a></div><div class="ttdeci">void matrix_frac_free(struct matrix_fraction *m)</div><div class="ttdoc">Libera a memória alocada para uma matriz de frações.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00543">mathcore.c:543</a></div></div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00621">621</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  621</span>                                               {</div>
+<div class="line"><span class="lineno">  622</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  623</span> </div>
+<div class="line"><span class="lineno">  624</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
+<div class="line"><span class="lineno">  625</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  626</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *temp = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
+<div class="line"><span class="lineno">  627</span>        <a class="code hl_function" href="#gac7145dde0d553cdc86e8dcec98e2cdd5">matrix_frac_free</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
+<div class="line"><span class="lineno">  628</span>        free(atual);</div>
+<div class="line"><span class="lineno">  629</span>        atual = temp;</div>
+<div class="line"><span class="lineno">  630</span>    }</div>
+<div class="line"><span class="lineno">  631</span> </div>
+<div class="line"><span class="lineno">  632</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a> = NULL;</div>
+<div class="line"><span class="lineno">  633</span>    l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a> = 0;</div>
+<div class="line"><span class="lineno">  634</span>}</div>
+<div class="ttc" id="agroup__matrizes_html_gac7145dde0d553cdc86e8dcec98e2cdd5"><div class="ttname"><a href="#gac7145dde0d553cdc86e8dcec98e2cdd5">matrix_frac_free</a></div><div class="ttdeci">void matrix_frac_free(struct matrix_fraction *m)</div><div class="ttdoc">Libera a memória alocada para uma matriz de frações.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00567">mathcore.c:567</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -343,20 +343,20 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00583">583</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  583</span>                                                {</div>
-<div class="line"><span class="lineno">  584</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  585</span> </div>
-<div class="line"><span class="lineno">  586</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
-<div class="line"><span class="lineno">  587</span>    <span class="keywordtype">int</span> i = 1;</div>
-<div class="line"><span class="lineno">  588</span> </div>
-<div class="line"><span class="lineno">  589</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
-<div class="line"><span class="lineno">  590</span>        printf(<span class="stringliteral">&quot;Matriz %d de %d: \n&quot;</span>, i, l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a>);</div>
-<div class="line"><span class="lineno">  591</span>        <a class="code hl_function" href="#ga106a13c0ba79f7285d77252957a145d7">matrix_print_frac</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
-<div class="line"><span class="lineno">  592</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
-<div class="line"><span class="lineno">  593</span>        i++;</div>
-<div class="line"><span class="lineno">  594</span>    }</div>
-<div class="line"><span class="lineno">  595</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00607">607</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  607</span>                                                {</div>
+<div class="line"><span class="lineno">  608</span>    <span class="keywordflow">if</span> (l == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  609</span> </div>
+<div class="line"><span class="lineno">  610</span>    <span class="keyword">struct </span><a class="code hl_struct" href="structelement__matrix.html">element_matrix</a> *atual = l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a7dc45ca483d36604abb61c0b5d3ef072">first</a>;</div>
+<div class="line"><span class="lineno">  611</span>    <span class="keywordtype">int</span> i = 1;</div>
+<div class="line"><span class="lineno">  612</span> </div>
+<div class="line"><span class="lineno">  613</span>    <span class="keywordflow">while</span> (atual != NULL) {</div>
+<div class="line"><span class="lineno">  614</span>        printf(<span class="stringliteral">&quot;Matriz %d de %d: \n&quot;</span>, i, l-&gt;<a class="code hl_variable" href="structlista__matrix.html#a38928810838868e6b79c39a169eccfee">n</a>);</div>
+<div class="line"><span class="lineno">  615</span>        <a class="code hl_function" href="#ga106a13c0ba79f7285d77252957a145d7">matrix_print_frac</a>(atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#afe708ff9b1d9aacc8e126b5b905c2de2">matriz</a>);</div>
+<div class="line"><span class="lineno">  616</span>        atual = atual-&gt;<a class="code hl_variable" href="structelement__matrix.html#a0f0e93e94e52ca68ceed95067cfa582b">next</a>;</div>
+<div class="line"><span class="lineno">  617</span>        i++;</div>
+<div class="line"><span class="lineno">  618</span>    }</div>
+<div class="line"><span class="lineno">  619</span>}</div>
 <div class="ttc" id="agroup__matrizes_html_ga106a13c0ba79f7285d77252957a145d7"><div class="ttname"><a href="#ga106a13c0ba79f7285d77252957a145d7">matrix_print_frac</a></div><div class="ttdeci">void matrix_print_frac(struct matrix_fraction *m)</div><div class="ttdoc">Imprime uma matriz de frações alinhada em colunas de largura fixa no terminal.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00465">mathcore.c:465</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -601,65 +601,89 @@ Funções</h2></td></tr>
 
 <p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00482">482</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  482</span>                                                      {</div>
-<div class="line"><span class="lineno">  483</span>    <span class="keywordflow">if</span> (m == NULL) <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  484</span> </div>
-<div class="line"><span class="lineno">  485</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> limite;</div>
-<div class="line"><span class="lineno">  486</span>    <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a> &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>) {</div>
-<div class="line"><span class="lineno">  487</span>        limite = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>;</div>
-<div class="line"><span class="lineno">  488</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  489</span>        limite = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>;</div>
-<div class="line"><span class="lineno">  490</span>    }</div>
-<div class="line"><span class="lineno">  491</span> </div>
-<div class="line"><span class="lineno">  492</span>    <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> k = 0; k &lt; limite; k++) {</div>
-<div class="line"><span class="lineno">  493</span>        <span class="comment">// Se o pivô atual for zero, procura uma linha abaixo pra fazer a troca</span></div>
-<div class="line"><span class="lineno">  494</span>        <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k].<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> == 0) {</div>
-<div class="line"><span class="lineno">  495</span>            <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> troca = k;</div>
+<div class="line"><span class="lineno">  483</span>    <span class="comment">// Verifica se o ponteiro da matriz é nulo para evitar falha de segmentação (SegFault)</span></div>
+<div class="line"><span class="lineno">  484</span>    <span class="keywordflow">if</span> (m == NULL) <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    <span class="comment">// Define o número máximo de pivôs na diagonal principal: min(linhas, colunas)</span></div>
+<div class="line"><span class="lineno">  487</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> limite;</div>
+<div class="line"><span class="lineno">  488</span>    <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a> &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>) {</div>
+<div class="line"><span class="lineno">  489</span>        limite = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>;</div>
+<div class="line"><span class="lineno">  490</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  491</span>        limite = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>;</div>
+<div class="line"><span class="lineno">  492</span>    }</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>    <span class="comment">// Percorre cada posição da diagonal principal onde deve existir um pivô</span></div>
+<div class="line"><span class="lineno">  495</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> k = 0; k &lt; limite; k++) {</div>
 <div class="line"><span class="lineno">  496</span> </div>
-<div class="line"><span class="lineno">  497</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = k + 1; i &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>; i++) {</div>
-<div class="line"><span class="lineno">  498</span>                <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k].<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> != 0) {</div>
-<div class="line"><span class="lineno">  499</span>                    troca = i;</div>
-<div class="line"><span class="lineno">  500</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  501</span>                }</div>
-<div class="line"><span class="lineno">  502</span>            }</div>
-<div class="line"><span class="lineno">  503</span> </div>
-<div class="line"><span class="lineno">  504</span>            <span class="keywordflow">if</span> (troca == k) {</div>
-<div class="line"><span class="lineno">  505</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  506</span>            }</div>
-<div class="line"><span class="lineno">  507</span> </div>
-<div class="line"><span class="lineno">  508</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = 0; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
-<div class="line"><span class="lineno">  509</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> temp = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j];</div>
-<div class="line"><span class="lineno">  510</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[troca * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j];</div>
-<div class="line"><span class="lineno">  511</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[troca * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = temp;</div>
-<div class="line"><span class="lineno">  512</span>            }</div>
-<div class="line"><span class="lineno">  513</span>        }</div>
-<div class="line"><span class="lineno">  514</span>        <span class="comment">// Normaliza a linha do pivô dividindo cada elemento pelo pivô</span></div>
-<div class="line"><span class="lineno">  515</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> pivo = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k];</div>
-<div class="line"><span class="lineno">  516</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = k; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
-<div class="line"><span class="lineno">  517</span>            <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> divid = <a class="code hl_function" href="group__fracoes.html#ga20920f4bf86c285b3cbecb455e8c7881">div_frac</a>(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j], pivo);</div>
-<div class="line"><span class="lineno">  518</span>            m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = <a class="code hl_function" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c">simp_fraction</a>(divid);</div>
-<div class="line"><span class="lineno">  519</span>        }</div>
-<div class="line"><span class="lineno">  520</span> </div>
-<div class="line"><span class="lineno">  521</span>        <span class="comment">// Zerando os elementos abaixo do pivô na coluna k</span></div>
-<div class="line"><span class="lineno">  522</span>        <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>; i++) {</div>
-<div class="line"><span class="lineno">  523</span> </div>
-<div class="line"><span class="lineno">  524</span>            <span class="keywordflow">if</span>(i == k) {</div>
-<div class="line"><span class="lineno">  525</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  526</span>            }</div>
-<div class="line"><span class="lineno">  527</span>            <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> fat = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k];</div>
+<div class="line"><span class="lineno">  497</span>        <span class="comment">//Verifica se o pivô atual m[k][k] é zero (numerador == 0)</span></div>
+<div class="line"><span class="lineno">  498</span>        <span class="comment">// A indexação linear (k * m-&gt;c + k) acessa a linha k, coluna k na memória contígua</span></div>
+<div class="line"><span class="lineno">  499</span>        <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k].<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> == 0) {</div>
+<div class="line"><span class="lineno">  500</span>            <span class="comment">// Guarda o índice da linha candidata para troca (inicialmente a própria linha k)</span></div>
+<div class="line"><span class="lineno">  501</span>            <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> troca = k;</div>
+<div class="line"><span class="lineno">  502</span> </div>
+<div class="line"><span class="lineno">  503</span>            <span class="comment">// Procura, nas linhas abaixo de k, a primeira que tenha elemento não nulo na coluna k</span></div>
+<div class="line"><span class="lineno">  504</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = k + 1; i &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>; i++) {</div>
+<div class="line"><span class="lineno">  505</span>                <span class="keywordflow">if</span> (m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k].<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> != 0) {</div>
+<div class="line"><span class="lineno">  506</span>                    troca = i; <span class="comment">// Registra a linha encontrada</span></div>
+<div class="line"><span class="lineno">  507</span>                    <span class="keywordflow">break</span>;     <span class="comment">// Interrompe a busca assim que acha o primeiro pivô válido</span></div>
+<div class="line"><span class="lineno">  508</span>                }</div>
+<div class="line"><span class="lineno">  509</span>            }</div>
+<div class="line"><span class="lineno">  510</span> </div>
+<div class="line"><span class="lineno">  511</span>            <span class="comment">// Se nenhuma linha abaixo tinha elemento diferente de zero na coluna k,</span></div>
+<div class="line"><span class="lineno">  512</span>            <span class="comment">// toda a coluna abaixo da diagonal já é nula; avança para o próximo pivô</span></div>
+<div class="line"><span class="lineno">  513</span>            <span class="keywordflow">if</span> (troca == k) {</div>
+<div class="line"><span class="lineno">  514</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  515</span>            }</div>
+<div class="line"><span class="lineno">  516</span> </div>
+<div class="line"><span class="lineno">  517</span>            <span class="comment">// Troca todos os elementos da linha k com os da linha &#39;troca&#39;, coluna por coluna</span></div>
+<div class="line"><span class="lineno">  518</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = 0; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
+<div class="line"><span class="lineno">  519</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> temp = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j];               <span class="comment">// Salva fração da linha k</span></div>
+<div class="line"><span class="lineno">  520</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[troca * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j];             <span class="comment">// Copia fração de &#39;troca&#39; para k</span></div>
+<div class="line"><span class="lineno">  521</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[troca * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = temp;                           <span class="comment">// Restaura fração salva em &#39;troca&#39;</span></div>
+<div class="line"><span class="lineno">  522</span>            }</div>
+<div class="line"><span class="lineno">  523</span>        }</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>        <span class="comment">//Transforma o pivô m[k][k] em 1/1</span></div>
+<div class="line"><span class="lineno">  526</span>        <span class="comment">// Armazena o valor atual do pivô antes que a própria célula m[k][k] seja sobrescrita no loop</span></div>
+<div class="line"><span class="lineno">  527</span>        <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> pivo = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k];</div>
 <div class="line"><span class="lineno">  528</span> </div>
-<div class="line"><span class="lineno">  529</span>            <span class="keywordflow">if</span> (fat.<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> == 0) {</div>
-<div class="line"><span class="lineno">  530</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  531</span>            }</div>
-<div class="line"><span class="lineno">  532</span> </div>
-<div class="line"><span class="lineno">  533</span>            <span class="keywordflow">for</span>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = k; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
-<div class="line"><span class="lineno">  534</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> produto = <a class="code hl_function" href="group__fracoes.html#ga8ece920c64a461ed8dbb2cf2e2b42c03">mult_frac</a>(fat, m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j]);</div>
-<div class="line"><span class="lineno">  535</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> resultado = <a class="code hl_function" href="group__fracoes.html#gae3a36eaed5ad41e08049a2ec71ffe408">sub_frac</a>(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j], produto);</div>
-<div class="line"><span class="lineno">  536</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = resultado;</div>
-<div class="line"><span class="lineno">  537</span> </div>
-<div class="line"><span class="lineno">  538</span>            }</div>
-<div class="line"><span class="lineno">  539</span>        }</div>
-<div class="line"><span class="lineno">  540</span>    }</div>
-<div class="line"><span class="lineno">  541</span>}</div>
+<div class="line"><span class="lineno">  529</span>        <span class="comment">// Percorre a linha k a partir da coluna k (colunas anteriores já estão zeradas)</span></div>
+<div class="line"><span class="lineno">  530</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = k; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
+<div class="line"><span class="lineno">  531</span>            <span class="comment">// Divide o elemento atual pelo pivô para escalonar a linha</span></div>
+<div class="line"><span class="lineno">  532</span>            <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> divid = <a class="code hl_function" href="group__fracoes.html#ga20920f4bf86c285b3cbecb455e8c7881">div_frac</a>(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j], pivo);</div>
+<div class="line"><span class="lineno">  533</span>            <span class="comment">// Garante que a fração resultante fique na forma irredutível</span></div>
+<div class="line"><span class="lineno">  534</span>            m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = <a class="code hl_function" href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c">simp_fraction</a>(divid);</div>
+<div class="line"><span class="lineno">  535</span>        }</div>
+<div class="line"><span class="lineno">  536</span> </div>
+<div class="line"><span class="lineno">  537</span>        <span class="comment">//zera todos os elementos acima e abaixo do pivô na coluna k</span></div>
+<div class="line"><span class="lineno">  538</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a4683d173af49173641dcfa49e0519a9e">l</a>; i++) {</div>
+<div class="line"><span class="lineno">  539</span> </div>
+<div class="line"><span class="lineno">  540</span>            <span class="comment">// Pula a própria linha do pivô para não zerar o 1/1 recém-calculado</span></div>
+<div class="line"><span class="lineno">  541</span>            <span class="keywordflow">if</span> (i == k) {</div>
+<div class="line"><span class="lineno">  542</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  543</span>            }</div>
+<div class="line"><span class="lineno">  544</span> </div>
+<div class="line"><span class="lineno">  545</span>            <span class="comment">// Captura o fator multiplicativo m[i][k] que precisa ser zerado na linha i</span></div>
+<div class="line"><span class="lineno">  546</span>            <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> fat = m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + k];</div>
+<div class="line"><span class="lineno">  547</span> </div>
+<div class="line"><span class="lineno">  548</span>            <span class="comment">// Se o elemento na coluna k já for zero, a linha i não precisa ser alterada</span></div>
+<div class="line"><span class="lineno">  549</span>            <span class="keywordflow">if</span> (fat.<a class="code hl_variable" href="structfraction.html#a7700ec3a4dbbd05ba26e243fe5583a85">num</a> == 0) {</div>
+<div class="line"><span class="lineno">  550</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  551</span>            }</div>
+<div class="line"><span class="lineno">  552</span> </div>
+<div class="line"><span class="lineno">  553</span>            <span class="comment">// Aplica a operação elementar: Linha[i] = Linha[i] - (fator * Linha[k])</span></div>
+<div class="line"><span class="lineno">  554</span>            <span class="comment">// Começa em j = k porque as colunas anteriores a k na linha do pivô são zero</span></div>
+<div class="line"><span class="lineno">  555</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> j = k; j &lt; m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a>; j++) {</div>
+<div class="line"><span class="lineno">  556</span>                <span class="comment">// Multiplica o fator pelo elemento correspondente da linha do pivô</span></div>
+<div class="line"><span class="lineno">  557</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> produto = <a class="code hl_function" href="group__fracoes.html#ga8ece920c64a461ed8dbb2cf2e2b42c03">mult_frac</a>(fat, m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[k * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j]);</div>
+<div class="line"><span class="lineno">  558</span>                <span class="comment">// Subtrai o produto do elemento atual da linha i (sub_frac já retorna simplificado)</span></div>
+<div class="line"><span class="lineno">  559</span>                <span class="keyword">struct </span><a class="code hl_struct" href="structfraction.html">fraction</a> resultado = <a class="code hl_function" href="group__fracoes.html#gae3a36eaed5ad41e08049a2ec71ffe408">sub_frac</a>(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j], produto);</div>
+<div class="line"><span class="lineno">  560</span>                <span class="comment">// Atualiza a célula m[i][j] com a nova fração exata</span></div>
+<div class="line"><span class="lineno">  561</span>                m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#a23508076dd111ea0bf9f3990f8ee7949">c</a> + j] = resultado;</div>
+<div class="line"><span class="lineno">  562</span>            }</div>
+<div class="line"><span class="lineno">  563</span>        }</div>
+<div class="line"><span class="lineno">  564</span>    }</div>
+<div class="line"><span class="lineno">  565</span>}</div>
 <div class="ttc" id="agroup__fracoes_html_ga20920f4bf86c285b3cbecb455e8c7881"><div class="ttname"><a href="group__fracoes.html#ga20920f4bf86c285b3cbecb455e8c7881">div_frac</a></div><div class="ttdeci">struct fraction div_frac(struct fraction a, struct fraction b)</div><div class="ttdoc">Calcula a divisão exata entre duas frações.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00201">mathcore.c:201</a></div></div>
 <div class="ttc" id="agroup__fracoes_html_ga538c25c4d7d15a0ad12d8227f261ef7c"><div class="ttname"><a href="group__fracoes.html#ga538c25c4d7d15a0ad12d8227f261ef7c">simp_fraction</a></div><div class="ttdeci">struct fraction simp_fraction(struct fraction f)</div><div class="ttdoc">Reduz uma fração aos seus menores termos e normaliza o sinal.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00123">mathcore.c:123</a></div></div>
 <div class="ttc" id="agroup__fracoes_html_ga8ece920c64a461ed8dbb2cf2e2b42c03"><div class="ttname"><a href="group__fracoes.html#ga8ece920c64a461ed8dbb2cf2e2b42c03">mult_frac</a></div><div class="ttdeci">struct fraction mult_frac(struct fraction a, struct fraction b)</div><div class="ttdoc">Calcula o produto exato entre duas frações.</div><div class="ttdef"><b>Definição</b> <a href="mathcore_8c_source.html#l00186">mathcore.c:186</a></div></div>
@@ -690,13 +714,13 @@ Funções</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00543">543</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  543</span>                                                 {</div>
-<div class="line"><span class="lineno">  544</span>        <span class="keywordflow">if</span> (m != NULL) {</div>
-<div class="line"><span class="lineno">  545</span>        free(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>);</div>
-<div class="line"><span class="lineno">  546</span>        free(m);</div>
-<div class="line"><span class="lineno">  547</span>    }</div>
-<div class="line"><span class="lineno">  548</span>}</div>
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00567">567</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  567</span>                                                 {</div>
+<div class="line"><span class="lineno">  568</span>        <span class="keywordflow">if</span> (m != NULL) {</div>
+<div class="line"><span class="lineno">  569</span>        free(m-&gt;<a class="code hl_variable" href="structmatrix__fraction.html#ae95b5d3de2614e9c61f82833c9b1734a">v</a>);</div>
+<div class="line"><span class="lineno">  570</span>        free(m);</div>
+<div class="line"><span class="lineno">  571</span>    }</div>
+<div class="line"><span class="lineno">  572</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
