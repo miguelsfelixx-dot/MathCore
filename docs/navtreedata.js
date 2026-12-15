@@ -26,20 +26,20 @@ var NAVTREE =
 [
   [ "MathCore", "index.html", [
     [ "MathCore — Biblioteca de Matemática Elementar e Álgebra Linear(matrizes) exata em C", "index.html", "index" ],
-    [ "Topics", "topics.html", "topics" ],
-    [ "Data Structures", "annotated.html", [
-      [ "Data Structures", "annotated.html", "annotated_dup" ],
-      [ "Data Structure Index", "classes.html", null ],
-      [ "Data Fields", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Variables", "functions_vars.html", null ]
+    [ "Tópicos", "topics.html", "topics" ],
+    [ "Estruturas de dados", "annotated.html", [
+      [ "Estruturas de Dados", "annotated.html", "annotated_dup" ],
+      [ "Índice das Estruturas de Dados", "classes.html", null ],
+      [ "Campos de Dados", "functions.html", [
+        [ "Todos", "functions.html", null ],
+        [ "Variáveis", "functions_vars.html", null ]
       ] ]
     ] ],
-    [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "Globals", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Functions", "globals_func.html", null ]
+    [ "Arquivos", "files.html", [
+      [ "Lista de Arquivos", "files.html", "files_dup" ],
+      [ "Globais", "globals.html", [
+        [ "Todos", "globals.html", null ],
+        [ "Funções", "globals_func.html", null ]
       ] ]
     ] ]
   ] ]
@@ -50,6 +50,6 @@ var NAVTREEINDEX =
 "annotated.html"
 ];
 
-const SYNCONMSG = 'click to disable panel synchronization';
-const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+const SYNCONMSG = 'clique para desativar a sincronização do painel';
+const SYNCOFFMSG = 'clique para ativar a sincronização do painel';
+const LISTOFALLMEMBERS = 'Lista de todos os Membros';

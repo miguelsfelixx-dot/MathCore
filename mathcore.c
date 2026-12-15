@@ -481,7 +481,7 @@ void matrix_print_frac(struct matrix_fraction *m) {
 
 void matrix_frac_escalonar(struct matrix_fraction *m) {
     if (m == NULL) return;
-    
+
     unsigned int limite;
     if (m->l < m->c) {
         limite = m->l;
@@ -513,14 +513,14 @@ void matrix_frac_escalonar(struct matrix_fraction *m) {
         }
         // Normaliza a linha do pivô dividindo cada elemento pelo pivô
         struct fraction pivo = m->v[k * m->c + k];
-        for (int j = k; j < m->c; j++) {
+        for (unsigned int j = k; j < m->c; j++) {
             struct fraction divid = div_frac(m->v[k * m->c + j], pivo);
             m->v[k * m->c + j] = simp_fraction(divid);
         }
 
         // Zerando os elementos abaixo do pivô na coluna k
-        for(int i = 0; i < m->l; i++) {
-            
+        for(unsigned int i = 0; i < m->l; i++) {
+
             if(i == k) {
                 continue;
             }
@@ -530,10 +530,10 @@ void matrix_frac_escalonar(struct matrix_fraction *m) {
                 continue;
             }
 
-            for(int j = k; j < m->c; j++) {
+            for(unsigned int j = k; j < m->c; j++) {
                 struct fraction produto = mult_frac(fat, m->v[k * m->c + j]);
                 struct fraction resultado = sub_frac(m->v[i * m->c + j], produto);
-                m->v[i * m->c + j] = simp_fraction(resultado);
+                m->v[i * m->c + j] = resultado;
 
             }
         }

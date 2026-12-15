@@ -226,7 +226,7 @@ struct lista_matrix {
 struct matrix *matrix_new(unsigned int l, unsigned int c);
 
 /**
- * @brief Libera toda a memória alocada para uma matriz de números tipo float.
+ * @brief Disponibiliza memória alocada para uma matriz de números tipo float.
  * @param m Ponteiro para a matriz a ser desalocada.
  */
 void mat_free(struct matrix *m);
@@ -250,7 +250,7 @@ void matrix_set(struct matrix *m, int i, int j, float valor);
 float matrix_lecture(struct matrix *m, int i, int j);
 
 /**
- * @brief Imprime os elementos de uma matriz de floats formatados no terminal.
+ * @brief Imprime os elementos de uma matriz de floats.
  * @param m Ponteiro para a matriz a ser exibida.
  */
 void matrix_print(struct matrix *m);
@@ -347,8 +347,8 @@ void matrix_set_fraction(struct matrix_fraction *m, unsigned int i, unsigned int
 void matrix_print_frac(struct matrix_fraction *m);
 
 /**
- * @brief Escalona uma matriz de frações para a forma escalonada reduzida por linhas (Gauss-Jordan).
- * @details Executa in-place: pivoteamento parcial, normalização do pivô em 1/1 e zeramento
+ * @brief Escalona uma matriz de frações para a forma escalonada reduzida por linhas.
+ * @details Executa: pivoteamento parcial, normalização do pivô em 1/1 e zeramento
  * dos elementos acima e abaixo da diagonal principal com aritmética racional exata.
  * @param m Ponteiro para a matriz de frações a ser escalonada.
  */
@@ -380,7 +380,7 @@ void lista_matrix_escalonar(struct lista_matrix *l);
 void lista_matrix_print(struct lista_matrix *l);
 
 /**
- * @brief Desaloca todas as matrizes e nós da lista encadeada e reinicia o descritor.
+ * @brief Libera todas as matrizes e nós da lista encadeada e reinicia a lista.
  * @note Não executa @c free(l), permitindo que @c struct lista_matrix seja declarada na stack.
  * @param l Minha lista de matrizes.
  */
@@ -436,7 +436,7 @@ unsigned long arranjo_simples(unsigned int n, unsigned int p);
  * @brief Calcula o número de combinações simples C(n, p).
  * @param n Total de elementos disponíveis.
  * @param p Tamanho de cada subconjunto.
- * @return Coeficiente binomial C(n, p), ou 0 se p > n.
+ * @return C(n, p), ou 0 se p > n.
  */
 unsigned long combinacao_simples(unsigned int n, unsigned int p);
 
@@ -558,7 +558,7 @@ void add_via_terminal(struct lista *l, int argc, char *argv[]);
 void remove_final(struct lista *l);
 
 /**
- * @brief Busca e remove a primeira ocorrência de um valor inteiro na lista.
+ * @brief Busca e remove pelo valor solicitado na lista.
  * @param l Ponteiro para a lista.
  * @param value Valor inteiro a ser removido.
  */
