@@ -138,8 +138,8 @@ Funções</h2></td></tr>
 <tr class="memdesc:ga0ef73845e4a03990dd151868f2f77484"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disponibiliza memória alocada para uma matriz de números tipo float.  <br /></td></tr>
 <tr class="memitem:ga91a302819eecde05401197086073fa47" id="r_ga91a302819eecde05401197086073fa47"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga91a302819eecde05401197086073fa47">matrix_set</a> (struct <a class="el" href="structmatrix.html">matrix</a> *m, int i, int j, float valor)</td></tr>
 <tr class="memdesc:ga91a302819eecde05401197086073fa47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atribui um valor em ponto flutuante na posição (i, j) da matriz.  <br /></td></tr>
-<tr class="memitem:gaf7f91f832268e40ccde1cc51e310453b" id="r_gaf7f91f832268e40ccde1cc51e310453b"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#gaf7f91f832268e40ccde1cc51e310453b">matrix_lecture</a> (struct <a class="el" href="structmatrix.html">matrix</a> *m, int i, int j)</td></tr>
-<tr class="memdesc:gaf7f91f832268e40ccde1cc51e310453b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o elemento armazenado na posição (i, j) da matriz.  <br /></td></tr>
+<tr class="memitem:gae7a46f2a2278212eb895e8c29c84fb91" id="r_gae7a46f2a2278212eb895e8c29c84fb91"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#gae7a46f2a2278212eb895e8c29c84fb91">matrix_reading</a> (struct <a class="el" href="structmatrix.html">matrix</a> *m, int i, int j)</td></tr>
+<tr class="memdesc:gae7a46f2a2278212eb895e8c29c84fb91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o elemento armazenado na posição (i, j) da matriz.  <br /></td></tr>
 <tr class="memitem:ga4854e5347bbc01d21236dce7eb6d9156" id="r_ga4854e5347bbc01d21236dce7eb6d9156"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga4854e5347bbc01d21236dce7eb6d9156">matrix_print</a> (struct <a class="el" href="structmatrix.html">matrix</a> *m)</td></tr>
 <tr class="memdesc:ga4854e5347bbc01d21236dce7eb6d9156"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime os elementos de uma matriz de floats.  <br /></td></tr>
 <tr class="memitem:ga3fadfbc861c5f6a698e180efa8b64bd1" id="r_ga3fadfbc861c5f6a698e180efa8b64bd1"><td class="memItemLeft">struct <a class="el" href="structmatrix.html">matrix</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ga3fadfbc861c5f6a698e180efa8b64bd1">matrix_soma</a> (struct <a class="el" href="structmatrix.html">matrix</a> *a, struct <a class="el" href="structmatrix.html">matrix</a> *b)</td></tr>
@@ -724,51 +724,6 @@ Funções</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="gaf7f91f832268e40ccde1cc51e310453b" name="gaf7f91f832268e40ccde1cc51e310453b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf7f91f832268e40ccde1cc51e310453b">&#9670;&#160;</a></span>matrix_lecture()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float matrix_lecture </td>
-          <td>(</td>
-          <td class="paramtype">struct <a class="el" href="structmatrix.html">matrix</a> *</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>j</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Lê o elemento armazenado na posição (i, j) da matriz. </p>
-<dl class="params"><dt>Parâmetros</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">m</td><td>Ponteiro para a matriz. </td></tr>
-    <tr><td class="paramname">i</td><td>Índice da linha. </td></tr>
-    <tr><td class="paramname">j</td><td>Índice da coluna. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Retorna</dt><dd>Valor armazenado em (i, j), ou 0.0 se o ponteiro ou os índices forem inválidos. </dd></dl>
-
-<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00247">247</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  247</span>                                                     {</div>
-<div class="line"><span class="lineno">  248</span>    <span class="keywordflow">if</span> (m != NULL &amp;&amp; i &lt; m-&gt;l &amp;&amp; j &lt; m-&gt;c) {</div>
-<div class="line"><span class="lineno">  249</span>        <span class="keywordflow">return</span> m-&gt;<a class="code hl_variable" href="structmatrix.html#a5f52df12b58956835aef6be488b93086">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix.html#a9499b963be4febd5b909822a4d0ae290">c</a> + j];</div>
-<div class="line"><span class="lineno">  250</span>    }</div>
-<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">return</span> 0.0;</div>
-<div class="line"><span class="lineno">  252</span>}</div>
-</div><!-- fragment -->
-</div>
-</div>
 <a id="ga3f4613b7fae337a3042832816c30f49f" name="ga3f4613b7fae337a3042832816c30f49f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga3f4613b7fae337a3042832816c30f49f">&#9670;&#160;</a></span>matrix_mult()</h2>
 
@@ -953,6 +908,51 @@ Funções</h2></td></tr>
 <div class="line"><span class="lineno">  478</span>    }</div>
 <div class="line"><span class="lineno">  479</span>    printf(<span class="stringliteral">&quot;\n&quot;</span>);</div>
 <div class="line"><span class="lineno">  480</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="gae7a46f2a2278212eb895e8c29c84fb91" name="gae7a46f2a2278212eb895e8c29c84fb91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae7a46f2a2278212eb895e8c29c84fb91">&#9670;&#160;</a></span>matrix_reading()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float matrix_reading </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structmatrix.html">matrix</a> *</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>j</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o elemento armazenado na posição (i, j) da matriz. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">m</td><td>Ponteiro para a matriz. </td></tr>
+    <tr><td class="paramname">i</td><td>Índice da linha. </td></tr>
+    <tr><td class="paramname">j</td><td>Índice da coluna. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Valor armazenado em (i, j), ou 0.0 se o ponteiro ou os índices forem inválidos. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="mathcore_8c_source.html#l00247">247</a> do arquivo <a class="el" href="mathcore_8c_source.html">mathcore.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  247</span>                                                     {</div>
+<div class="line"><span class="lineno">  248</span>    <span class="keywordflow">if</span> (m != NULL &amp;&amp; i &lt; m-&gt;l &amp;&amp; j &lt; m-&gt;c) {</div>
+<div class="line"><span class="lineno">  249</span>        <span class="keywordflow">return</span> m-&gt;<a class="code hl_variable" href="structmatrix.html#a5f52df12b58956835aef6be488b93086">v</a>[i * m-&gt;<a class="code hl_variable" href="structmatrix.html#a9499b963be4febd5b909822a4d0ae290">c</a> + j];</div>
+<div class="line"><span class="lineno">  250</span>    }</div>
+<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">  252</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>

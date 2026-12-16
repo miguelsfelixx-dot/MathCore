@@ -1,45 +1,6 @@
 #include "mathcore.h"
 
 int main(void) {
-/*
-    // exemplo de escalonamento de matriz composta por frações
-    struct matrix_fraction *m = mat_frac_new(3, 4);
-    if (m == NULL) {
-        fprintf(stderr, "Erro ao alocar memoria para a matriz.\n");
-        return 1;
-    }
-
-    // Linha 0: 2x + 4y - 3z = -4
-    matrix_set_fraction(m, 0, 0, 2, 1);
-    matrix_set_fraction(m, 0, 1, 4, 1);
-    matrix_set_fraction(m, 0, 2, -3, 1);
-    matrix_set_fraction(m, 0, 3, -4, 1);
-
-    // Linha 1: 1x - 2y + 6z = 6
-    matrix_set_fraction(m, 1, 0, 1, 1);
-    matrix_set_fraction(m, 1, 1, -2, 1);
-    matrix_set_fraction(m, 1, 2, 6, 1);
-    matrix_set_fraction(m, 1, 3, 6, 1);
-
-    // Linha 2: (1/2)x + (1/3)y + (3/4)z = 1/2
-    matrix_set_fraction(m, 2, 0, 1, 2);
-    matrix_set_fraction(m, 2, 1, 1, 3);
-    matrix_set_fraction(m, 2, 2, 3, 4);
-    matrix_set_fraction(m, 2, 3, 1, 2);
-
-    printf("Matriz original:\n");
-    matrix_print_frac(m);
-
-    matrix_frac_escalonar(m);
-
-    printf("\nMatriz escalonada (Gauss-Jordan):\n");
-    matrix_print_frac(m);
-
-    matrix_frac_free(m);
-
-    printf("\nLista encadeada de matrizes com fracoes\n\n");
-    //Lista encadeada de matrizes compostas por frações utilizando escalonamento*/
-
     struct lista_matrix l;
     l.first = NULL;
     l.n = 0;

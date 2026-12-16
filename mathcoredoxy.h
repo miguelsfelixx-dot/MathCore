@@ -96,7 +96,7 @@
  *
  *
  * @section compilacao Compilação no Linux
- * - **Executável:** `gcc -Wall -Wextra main.c mathcore.c -o programa -lm && ./programa`
+ * - **Executável:** `gcc -Wall example.c mathcore.c -o example -lm && ./example`
  * - **Documentação HTML:** `doxygen Doxyfile`
  */
 
@@ -247,7 +247,7 @@ void matrix_set(struct matrix *m, int i, int j, float valor);
  * @param j Índice da coluna.
  * @return Valor armazenado em (i, j), ou 0.0 se o ponteiro ou os índices forem inválidos.
  */
-float matrix_lecture(struct matrix *m, int i, int j);
+float matrix_reading(struct matrix *m, int i, int j);
 
 /**
  * @brief Imprime os elementos de uma matriz de floats.

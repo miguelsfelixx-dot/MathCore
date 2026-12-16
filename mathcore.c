@@ -244,7 +244,7 @@ void matrix_set(struct matrix *m, int i, int j, float valor) {
     }
 }
 
-float matrix_lecture(struct matrix *m, int i, int j) {
+float matrix_reading(struct matrix *m, int i, int j) {
     if (m != NULL && i < m->l && j < m->c) {
         return m->v[i * m->c + j];
     }
